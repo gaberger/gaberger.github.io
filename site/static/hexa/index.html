@@ -292,6 +292,25 @@ h3{font-size:18.5px;letter-spacing:-.01em;font-weight:700;margin-bottom:6px;line
 .gatecode{margin-top:14px;font:13px var(--mono);color:#c9d4e3;background:#070a10;border:1px solid var(--line);padding:10px 12px;border-radius:8px;overflow-x:auto;white-space:nowrap}
 .lim{border-left:3px solid var(--amber)}
 
+/* workflow */
+.wf{list-style:none;margin-top:40px;display:grid;gap:12px}
+.wfs{display:grid;grid-template-columns:44px minmax(0,1fr) minmax(0,1.15fr);gap:20px;align-items:start;padding:20px 22px;border-radius:var(--r);border:1px solid var(--line);background:var(--panel)}
+.wfn{font:700 14px var(--mono);color:var(--blue);width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:rgba(88,166,255,.1);border:1px solid rgba(88,166,255,.25)}
+.wfs h3{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.wfs h3 .who{font:600 11px var(--mono);letter-spacing:.06em;padding:3px 7px;border-radius:6px}
+.wfs p{color:var(--muted);font-size:14.5px}
+.wfs pre{font:12.5px/1.75 var(--mono);color:#c9d4e3;background:#070a10;border:1px solid var(--line);padding:12px 14px;border-radius:10px;overflow-x:auto;white-space:pre}
+
+/* verbs */
+.verbs{margin-top:36px}
+.vg dl{margin-top:12px;display:grid;gap:10px}
+.vg dt code{font-size:13px;color:#d6e2ff}
+.vg dd{color:var(--muted);font-size:14px;line-height:1.5;margin-top:2px}
+.vg dd code{font-size:12px}
+.vg .subs{display:block;margin-top:4px;font:12px/1.6 var(--mono);color:var(--dim)}
+.vnote{margin-top:12px;font-size:13.5px}
+@media (max-width:980px){.wfs{grid-template-columns:44px minmax(0,1fr)}.wfs pre{grid-column:1/-1}}
+
 /* final */
 .final{padding:110px 0;text-align:center;position:relative;overflow:hidden}
 .final::before{content:"";position:absolute;inset:auto 0 -40% 0;height:600px;background:radial-gradient(600px 300px at 50% 60%,rgba(120,150,255,.18),transparent 70%)}
@@ -362,11 +381,13 @@ footer .links{display:flex;gap:20px;flex-wrap:wrap}
 
 <nav aria-label="Primary">
   <div class="wrap">
-    <a class="brand" href="#top"><img src="assets/logo-dark.svg" alt="" width="28" height="28">hexa <span class="ver">v26.11.0</span></a>
+    <a class="brand" href="#top"><img src="assets/logo-dark.svg" alt="" width="28" height="28">hexa <span class="ver">v26.11.19</span></a>
     <div class="navlinks" id="navlinks">
       <a href="#why">Why</a>
       <a href="#how">How it works</a>
       <a href="#quickstart">Quick start</a>
+      <a href="#workflow">Workflow</a>
+      <a href="#verbs">Verbs</a>
       <a href="#hexagonal">Rules</a>
       <a href="#evidence">Evidence</a>
       <a href="#limits">Limits</a>
@@ -402,7 +423,7 @@ footer .links{display:flex;gap:20px;flex-wrap:wrap}
     </div>
     <div class="term anim" id="term" aria-label="Example: hexa scaffold builds a Rust service and grades it A+">
       <div class="bar"><i></i><i></i><i></i><span>~/code — hexa scaffold</span></div>
-<pre><span class="ln"><span class="c-p">$</span> hexa scaffold <span class="c-a">"A bookmark service: SQLite store,</span></span><span class="ln"><span class="c-a">  HTTP API, tag search"</span> --lang rust --grade A</span><span class="ln"> </span><span class="ln"><span class="c-ok">✓</span> 8 files (rust) <span class="c-d">— gate: cargo test</span></span><span class="ln"><span class="c-ok">✓</span> floor gate green: <span class="c-b">cargo test</span></span><span class="ln"><span class="c-ok">✓</span> 2 designs → 2 critiques → build <span class="c-ok">GREEN</span></span><span class="ln"><span class="c-ok">✓</span> gate re-run: PASS <span class="c-d">— 27 test(s) ran</span></span><span class="ln"><span class="c-ok">✓</span> architecture grade: <span class="c-v">A+</span> <span class="c-d">— 100/100 (floor A)</span></span><span class="ln"> </span><span class="ln"><span class="c-p">$</span> <span class="cur"></span></span></pre>
+<pre><span class="ln"><span class="c-p">$</span> hexa scaffold <span class="c-a">"A bookmark service: SQLite store,</span></span><span class="ln"><span class="c-a">  HTTP API, tag search"</span> --target ./myapp \</span><span class="ln">  --lang rust --grade A</span><span class="ln"> </span><span class="ln"><span class="c-ok">✓</span> 8 files (rust) <span class="c-d">— gate: cargo test</span></span><span class="ln"><span class="c-ok">✓</span> floor gate green: <span class="c-b">cargo test</span></span><span class="ln"><span class="c-ok">✓</span> 2 designs → 2 critiques → build <span class="c-ok">GREEN</span></span><span class="ln"><span class="c-ok">✓</span> gate re-run: PASS <span class="c-d">— 27 test(s) ran</span></span><span class="ln"><span class="c-ok">✓</span> architecture grade: <span class="c-v">A+</span> <span class="c-d">— 100/100 (floor A)</span></span><span class="ln"> </span><span class="ln"><span class="c-p">$</span> <span class="cur"></span></span></pre>
     </div>
   </div>
 </header>
@@ -411,7 +432,7 @@ footer .links{display:flex;gap:20px;flex-wrap:wrap}
   <div class="wrap">
     <div class="s"><b class="g">A+ 100</b><span>hexa's own grade</span></div>
     <div class="s"><b>0</b><span>boundary violations</span></div>
-    <div class="s"><b>6</b><span>example projects, re-run clean</span></div>
+    <div class="s"><b>7</b><span>example projects, re-run clean</span></div>
     <div class="s"><b>3</b><span>languages: Rust, Go, TS</span></div>
     <div class="s"><b>1</b><span>binary, nothing running</span></div>
   </div>
@@ -561,7 +582,124 @@ footer .links{display:flex;gap:20px;flex-wrap:wrap}
         <aside><h3>Checks, doesn't echo</h3><p><code>doctor</code> resolves every configured model tier against the backends it can actually reach, so a tier nothing serves fails.</p></aside>
       </div>
     </div>
-    <p class="note">Longer walkthrough: <a href="https://github.com/gaberger/hexa/blob/main/docs/GETTING-STARTED.md">Getting started</a>. <code>hexa --help</code> lists every verb.</p>
+    <p class="note">Longer walkthrough: <a href="https://github.com/gaberger/hexa/blob/main/docs/GETTING-STARTED.md">Getting started</a>. <code>hexa --help</code> lists <a href="#verbs">every verb</a>.</p>
+  </div>
+</section>
+
+<section id="workflow">
+  <div class="wrap">
+    <div class="eyebrow">The workflow</div>
+    <h2>From an empty directory to a merged change, verb by verb.</h2>
+    <p class="sub">The order people actually run the commands in. A small fix skips straight to the gate: <code>hexa loop gate '&lt;cmd&gt;'</code>, make the edit, then <code>hexa do gate</code>. A feature-sized change takes every stage.</p>
+    <ol class="wf">
+      <li class="wfs reveal"><div class="wfn">01</div><div><h3>Set up <span class="who c">ONCE</span></h3><p>Install the binary, then check that every model tier resolves to something that answers.</p></div><pre>hexa bootstrap
+hexa doctor
+hexa self-update</pre></li>
+      <li class="wfs reveal"><div class="wfn">02</div><div><h3>Start a project <span class="who c">FLOOR</span></h3><p>A deterministic skeleton, or the skeleton plus what you described, gated on the build and the grade.</p></div><pre>hexa init ./myapp --scaffold --lang rust
+hexa scaffold "&lt;intent&gt;" --target ./myapp --lang rust --grade A</pre></li>
+      <li class="wfs reveal"><div class="wfn">03</div><div><h3>Orient <span class="who c">READ</span></h3><p>Where the work stands, the next step, and what a file touches before you edit it.</p></div><pre>hexa status
+hexa go
+hexa graph build
+hexa graph context &lt;path&gt;
+hexa memory search &lt;topic&gt;</pre></li>
+      <li class="wfs reveal"><div class="wfn">04</div><div><h3>Design <span class="who m">MODEL</span></h3><p>For a feature-sized change: brainstorm, draft, let reviewers who never saw the draft attack it, then turn the committed draft into an ADR.</p></div><pre>hexa design brainstorm "&lt;idea&gt;"
+hexa design draft
+hexa design review &lt;draft&gt;
+hexa design resolve &lt;report&gt; --accept &lt;ids&gt;
+hexa design adr &lt;draft&gt;</pre></li>
+      <li class="wfs reveal"><div class="wfn">05</div><div><h3>Decide and claim <span class="who c">LEDGER</span></h3><p>Record the decision this work is under, and the paths you will edit, before the first edit.</p></div><pre>hexa adr board
+hexa loop adr ADR-&lt;id&gt;
+hexa agent register --task &lt;name&gt; --lease &lt;path&gt;</pre></li>
+      <li class="wfs reveal"><div class="wfn">06</div><div><h3>Spec <span class="who h">PERSON</span></h3><p>Scenarios from the ADR and its ports, never the code. A person accepts them; an agent never does.</p></div><pre>hexa spec draft ADR-&lt;id&gt;
+hexa spec check ADR-&lt;id&gt;
+hexa spec accept ADR-&lt;id&gt;</pre></li>
+      <li class="wfs reveal"><div class="wfn">07</div><div><h3>Gate <span class="who r">RED</span></h3><p>One sealed test per scenario, each failing before the code exists, recorded as the gate.</p></div><pre>hexa spec tests ADR-&lt;id&gt; --crate &lt;dir&gt;
+hexa loop gate "hexa spec verify ADR-&lt;id&gt;"</pre></li>
+      <li class="wfs reveal"><div class="wfn">08</div><div><h3>Build <span class="who m">MODEL</span></h3><p>A model edits one file, or you commit your own patch, or a whole component is built to the gate. Nothing commits on red.</p></div><pre>hexa do run "&lt;task&gt;" --file &lt;f&gt; --evidence "&lt;cmd&gt;"
+hexa do gate --files &lt;f&gt; -e "&lt;cmd&gt;" -m "&lt;message&gt;"
+hexa build "&lt;challenge&gt;" --target &lt;dir&gt; --gate "&lt;cmd&gt;"</pre></li>
+      <li class="wfs reveal"><div class="wfn">09</div><div><h3>Harden and grade <span class="who c">GATES</span></h3><p>An adversary hunts for bugs the tests missed, the grade must hold, and the gate must notice a deleted module.</p></div><pre>hexa harden &lt;path&gt; --gate "&lt;cmd&gt;"
+hexa analyze . --grade A --exit-code
+hexa gate coverage --gate "&lt;cmd&gt;"</pre></li>
+      <li class="wfs reveal"><div class="wfn">10</div><div><h3>Ship <span class="who c">CI</span></h3><p>Every sealed test alone, proof each was red first, the docs checked against the code, the evidence written into the ADR.</p></div><pre>hexa spec verify --ci
+hexa spec verify ADR-&lt;id&gt; --prove
+hexa drift --since &lt;base&gt;
+hexa loop stage done
+hexa pr open --send</pre></li>
+      <li class="wfs reveal"><div class="wfn">11</div><div><h3>Close out <span class="who c">LEDGER</span></h3><p>Release the claim, see what is still open, and write down what is left and what you learned.</p></div><pre>hexa agent report --id &lt;id&gt; --outcome passed
+hexa finish
+hexa plan draft "&lt;what is left&gt;"
+hexa memory store lesson:&lt;topic&gt; "&lt;text&gt;"</pre></li>
+    </ol>
+    <p class="note">The <code>/hexa-workflow</code> skill walks the same loop step by step: <code>hexa skill sync</code> installs it.</p>
+  </div>
+</section>
+
+<section id="verbs" class="alt">
+  <div class="wrap">
+    <div class="eyebrow">Every verb</div>
+    <h2>Forty verbs, one binary.</h2>
+    <p class="sub">Everything <code>hexa --help</code> lists for v26.11.19, grouped by what it's for. Subcommands are under each verb; <code>hexa &lt;verb&gt; --help</code> gives the flags.</p>
+    <div class="grid3 verbs">
+      <div class="card vg reveal"><h3>Set up and orient</h3><dl>
+        <dt><code>bootstrap</code></dt><dd>Prerequisites, services, models and config.</dd>
+        <dt><code>init</code></dt><dd><code>.hexa/</code>, CLAUDE.md, hooks and skills; <code>--scaffold</code> adds a runnable skeleton.</dd>
+        <dt><code>doctor</code></dt><dd>PATH, toolchain, inference, and whether this binary is behind.</dd>
+        <dt><code>self-update</code></dt><dd>Install the newest published release.</dd>
+        <dt><code>status</code></dt><dd>The loop, what is in flight, and the next step.</dd>
+        <dt><code>go</code></dt><dd>The next step alone.</dd>
+        <dt><code>finish</code></dt><dd>Every open item, with the command that closes it.</dd>
+        <dt><code>hey</code></dt><dd>Plain English in; hexa picks the verb, shows it, runs it on confirmation.</dd>
+        <dt><code>refresh</code></dt><dd>Rewrite hexa's sections of CLAUDE.md in place.</dd>
+        <dt><code>config</code></dt><dd>Inference providers and model tiers.<span class="subs">inference · model</span></dd>
+      </dl></div>
+      <div class="card vg reveal"><h3>Make code</h3><dl>
+        <dt><code>scaffold</code></dt><dd>A described project on a deterministic skeleton, gated on the build and the grade.</dd>
+        <dt><code>do</code></dt><dd>One gated change: commits only on exit 0.<span class="subs">run · apply · gate · runs</span></dd>
+        <dt><code>build</code></dt><dd>Diverge, red-team, synthesize, then build to a gate.</dd>
+        <dt><code>harden</code></dt><dd>Hunt a target for bugs, verify each, fix under a gate.</dd>
+        <dt><code>api</code></dt><dd>OpenAPI from tagged driving ports, and the HTTP adapter that serves them.<span class="subs">spec · check · test · adapter · list</span></dd>
+      </dl></div>
+      <div class="card vg reveal"><h3>Design and decide</h3><dl>
+        <dt><code>design</code></dt><dd>Design before the ADR, with goldfish reviewers.<span class="subs">brainstorm · draft · review · resolve · adr</span></dd>
+        <dt><code>adr</code></dt><dd>The decision ledger: progress from evidence, features, gates, citations.<span class="subs">list · status · board · features · search · abandoned · gates · schema · specs · governing · doctor · accept · complete · supersede · reindex</span></dd>
+        <dt><code>plan</code></dt><dd>Workplans for a larger change, reconciled against the code.<span class="subs">create · execute · list · status · reconcile · schema · draft · drafts · lint · integrity · layers · ready · tests</span></dd>
+      </dl></div>
+      <div class="card vg reveal"><h3>Gate and spec</h3><dl>
+        <dt><code>spec</code></dt><dd>Draft, accept, seal tests that fail first, verify.<span class="subs">list · show · workplan · draft · tests · red · check · accept · seal · amend · verify</span></dd>
+        <dt><code>loop</code></dt><dd>Where the work stands: Design → Decide → Gate → Build → Harden.<span class="subs">show · line · adr · gate · stage · design · evidence · clear · resume · task</span></dd>
+        <dt><code>gate</code></dt><dd>Which module can be deleted without the gate noticing.<span class="subs">coverage</span></dd>
+        <dt><code>verify</code></dt><dd>Adversarially check a claim: CONFIRMED, REFUTED or INCONCLUSIVE.</dd>
+      </dl></div>
+      <div class="card vg reveal"><h3>Grade and understand</h3><dl>
+        <dt><code>analyze</code></dt><dd>The architecture grade: violations, cycles, dead exports.</dd>
+        <dt><code>graph</code></dt><dd>The code knowledge graph, and the excision oracle.<span class="subs">build · query · path · explain · context · consumers · status</span></dd>
+        <dt><code>drift</code></dt><dd>Where the docs and the code disagree, one reviewer per document.</dd>
+        <dt><code>docs</code></dt><dd>Freshness, terminology and module READMEs.<span class="subs">check · glossary · readmes · migrate-adr</span></dd>
+      </dl></div>
+      <div class="card vg reveal"><h3>Coordinate and remember</h3><dl>
+        <dt><code>agent</code></dt><dd>The task ledger: claim paths, report done.<span class="subs">register · report · list · release</span></dd>
+        <dt><code>memory</code></dt><dd>This project's lessons, gaps and decisions.<span class="subs">store · get · search · list · delete</span></dd>
+        <dt><code>insight</code></dt><dd>Follow-ups mentioned in transcripts and routed nowhere.<span class="subs">punch-list</span></dd>
+        <dt><code>gap</code></dt><dd>The dead ends hexa knows, and the pull request that closes one.<span class="subs">list · add · pr</span></dd>
+      </dl></div>
+      <div class="card vg reveal"><h3>Forge</h3><dl>
+        <dt><code>forge</code></dt><dd>Record a host and check this repository's target.<span class="subs">add · status</span></dd>
+        <dt><code>issue</code></dt><dd>File recorded bugs and gaps as issues, once each.<span class="subs">file · sync</span></dd>
+        <dt><code>pr</code></dt><dd>Open a pull request for the pushed branch.<span class="subs">open</span></dd>
+      </dl><p class="vnote">Each prints what it would send, and sends nothing without <code>--send</code>.</p></div>
+      <div class="card vg reveal"><h3>Measure</h3><dl>
+        <dt><code>bench</code></dt><dd>Which models pass the agent loop here.<span class="subs">agentic</span></dd>
+        <dt><code>spend</code></dt><dd>Tokens and dollars, by source and model.</dd>
+        <dt><code>eval</code></dt><dd>How well a model uses hexa, scored from transcripts.<span class="subs">run · report</span></dd>
+      </dl></div>
+      <div class="card vg reveal"><h3>Install and tooling</h3><dl>
+        <dt><code>skill</code></dt><dd>The embedded skills and agent roles.<span class="subs">list · sync · show</span></dd>
+        <dt><code>assets</code></dt><dd>Scaffold templates, provider presets, schemas.<span class="subs">list · sync</span></dd>
+        <dt><code>dev</code></dt><dd>Development tools.<span class="subs">analyze · validate · test · ci · build-keys · worktree · init · refresh · new</span></dd>
+        <dt><code>hook</code></dt><dd>The Claude Code hook handler; your hooks call it, you don't.</dd>
+      </dl></div>
+    </div>
   </div>
 </section>
 
@@ -614,7 +752,7 @@ footer .links{display:flex;gap:20px;flex-wrap:wrap}
 <section id="evidence" class="alt">
   <div class="wrap">
     <div class="eyebrow">Evidence</div>
-    <h2>Six projects, each from one sentence.</h2>
+    <h2>Seven projects, each from one sentence.</h2>
     <p class="sub">Every gate re-run from a clean build. The tests were broken on purpose to prove they fail: a passing test proves nothing until you've watched it go red.</p>
     <div class="grid3" style="margin-top:36px">
       <a class="card evc reveal" href="https://github.com/gaberger/hexa/tree/main/examples/linkstore-svc"><div class="top"><span class="lg">Rust</span><span>↗</span></div><h3>linkstore-svc</h3><p>Real I/O: HTTP, SQLite, a migration, 12 end-to-end tests against a live port.</p><div class="tests">27 tests <span>broke 7, restored 27</span></div></a>
@@ -623,6 +761,7 @@ footer .links{display:flex;gap:20px;flex-wrap:wrap}
       <a class="card evc reveal" href="https://github.com/gaberger/hexa/tree/main/examples/game-life-rs"><div class="top"><span class="lg">Rust</span><span>↗</span></div><h3>game-life-rs</h3><p>Pure logic, no I/O, from one sentence.</p><div class="tests">36 tests</div></a>
       <a class="card evc reveal" href="https://github.com/gaberger/hexa/tree/main/examples/ratelimiter-proof"><div class="top"><span class="lg">Rust</span><span>↗</span></div><h3>ratelimiter-proof</h3><p><code>hexa harden</code> found three bugs behind fourteen passing tests.</p><div class="tests">18 tests</div></a>
       <a class="card evc reveal" href="https://github.com/gaberger/hexa/tree/main/examples/game-ttt-go"><div class="top"><span class="lg">Go</span><span>↗</span></div><h3>game-ttt-go</h3><p>A perfect minimax player.</p><div class="tests">✓ green</div></a>
+      <a class="card evc reveal" href="https://github.com/gaberger/hexa/tree/main/examples/habit-streak-rs"><div class="top"><span class="lg">Rust</span><span>↗</span></div><h3>habit-streak-rs</h3><p>A habit tracker built end to end through hexa: design, ADR, accepted spec, sealed tests, then code.</p><div class="tests">78 tests <span>each red first</span></div></a>
     </div>
     <div class="grid3" style="margin-top:16px">
       <div class="bigc reveal"><div class="n g">10/10</div><h3>Repaired code it didn't write</h3><p>Ten single-token bugs in a 1,685-file project. Each line restored exactly, no test edited.</p></div>
@@ -657,11 +796,11 @@ footer .links{display:flex;gap:20px;flex-wrap:wrap}
     <div>
       <div class="eyebrow">Architecture</div>
       <h2>hexa grades itself, and passes.</h2>
-      <p class="sub">Seven crates, one binary, about 67k lines of Rust. Every source file has a layer and every import between crates is checked. A ratchet test fails on any new violation.</p>
+      <p class="sub">Seven crates, one binary, about 99k lines of Rust. Every source file has a layer and every import between crates is checked. A ratchet test fails on any new violation.</p>
       <div class="archstats">
         <div class="as reveal"><b class="g">A+ 100</b><span>architecture grade</span></div>
         <div class="as reveal"><b>0 / 0</b><span>violations / cycles</span></div>
-        <div class="as reveal"><b>165/165</b><span>files with a layer</span></div>
+        <div class="as reveal"><b>233/233</b><span>files with a layer</span></div>
         <div class="as reveal"><b>0</b><span>runtime deps in hexa-core</span></div>
       </div>
       <p class="note">Map: <a href="https://github.com/gaberger/hexa/blob/main/ARCHITECTURE.md">ARCHITECTURE.md</a>. Decisions: the append-only <a href="https://github.com/gaberger/hexa/blob/main/docs/adrs/INDEX.md">ADR ledger</a>.</p>
