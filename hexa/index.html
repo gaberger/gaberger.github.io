@@ -330,6 +330,29 @@ h3{font-size:18.5px;letter-spacing:-.01em;font-weight:700;margin-bottom:6px;line
 @media (max-width:980px){.agentgrid{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:640px){.hooks dl{grid-template-columns:minmax(0,1fr)}.hooks dd{border-top:0;padding-top:0}}
 
+.orient{margin-top:20px}
+.orient pre{margin-top:14px;font:12.5px/1.75 var(--mono);color:#c9d4e3;background:#070a10;border:1px solid var(--line);padding:12px 14px;border-radius:10px;overflow-x:auto;white-space:pre}
+.prio{margin:12px 0 12px 20px;color:var(--muted);font-size:15px;display:grid;gap:6px}
+.prio li::marker{color:var(--blue);font:600 13px var(--mono)}
+.sklist{margin-top:36px;align-items:start}
+.sklist dt{margin-top:14px}.sklist dt:first-child{margin-top:0}
+.sklist dt code{font-size:13px;color:#d6e2ff}
+.sklist dd{color:var(--muted);font-size:14px;line-height:1.5;margin-top:3px}
+.wfsmall{margin-top:40px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:22px;align-items:start;padding:22px 24px;border-radius:var(--r);border:1px solid rgba(63,185,80,.3);background:var(--panel)}
+.wfsmall p{color:var(--muted);font-size:14.5px}
+.wfsmall pre{font:12.5px/1.75 var(--mono);color:#c9d4e3;background:#070a10;border:1px solid var(--line);padding:12px 14px;border-radius:10px;overflow-x:auto;white-space:pre}
+.k{font:600 11.5px var(--mono);color:var(--dim);letter-spacing:.08em}
+.wfsmall .k{color:var(--green);margin-bottom:6px}
+.wfk{margin-top:36px;color:var(--blue)}
+.wfk+.wf{margin-top:12px}
+.wfsmall p+p{margin-top:8px}.wfsmall .say{color:var(--text);font-style:italic}
+.wfend{margin-top:20px}
+.tick{list-style:none;margin-top:12px;display:grid;gap:8px}
+.tick li{position:relative;padding-left:22px;color:var(--muted);font-size:14.5px}
+.tick li::before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:700}
+.tick b{color:var(--text)}
+@media (max-width:980px){.wfsmall{grid-template-columns:minmax(0,1fr)}}
+
 /* final */
 .final{padding:110px 0;text-align:center;position:relative;overflow:hidden}
 .final::before{content:"";position:absolute;inset:auto 0 -40% 0;height:600px;background:radial-gradient(600px 300px at 50% 60%,rgba(120,150,255,.18),transparent 70%)}
@@ -404,6 +427,7 @@ footer .links{display:flex;gap:20px;flex-wrap:wrap}
     <div class="navlinks" id="navlinks">
       <a href="#why">Why</a>
       <a href="#agent">How you use it</a>
+      <a href="#skills">Skills</a>
       <a href="#workflow">Workflow</a>
       <a href="#quickstart">By hand</a>
       <a href="#verbs">Verbs</a>
@@ -442,7 +466,7 @@ footer .links{display:flex;gap:20px;flex-wrap:wrap}
     </div>
     <div class="term anim" id="term" aria-label="Example: hexa init wires a project for the agent, then Claude Code runs with the hexa lead agent">
       <div class="bar"><i></i><i></i><i></i><span>~/code/myapp</span></div>
-<pre><span class="ln"><span class="c-p">$</span> hexa init .</span><span class="ln"><span class="c-ok">✓</span> AGENTS.md <span class="c-d">(the guide every agent reads)</span></span><span class="ln"><span class="c-ok">✓</span> .claude/settings.json <span class="c-d">(hooks)</span></span><span class="ln"><span class="c-ok">✓</span> .claude/skills/ <span class="c-d">(17 files)</span></span><span class="ln"><span class="c-ok">✓</span> .claude/agents/ <span class="c-d">(hexa-lead, hexa-builder)</span></span><span class="ln"> </span><span class="ln"><span class="c-p">$</span> claude --agent hexa-lead</span><span class="ln"><span class="c-p">&gt;</span> <span class="c-a">Add tag search to the bookmark service</span></span><span class="ln"><span class="c-b">[HEX]</span> feature-sized task and no loop gate</span><span class="ln">  recorded. Design → Decide → Gate → Build</span><span class="ln"><span class="c-v">⬡</span> /hexa-workflow <span class="c-d">— gate first, then the code</span></span><span class="ln"><span class="c-p">&gt;</span> <span class="cur"></span></span></pre>
+<pre><span class="ln"><span class="c-p">$</span> hexa init .</span><span class="ln"><span class="c-ok">✓</span> AGENTS.md <span class="c-d">(the guide every agent reads)</span></span><span class="ln"><span class="c-ok">✓</span> .claude/settings.json <span class="c-d">(hooks)</span></span><span class="ln"><span class="c-ok">✓</span> .claude/skills/ <span class="c-d">(17 files)</span></span><span class="ln"><span class="c-ok">✓</span> .claude/agents/ <span class="c-d">(hexa-lead, hexa-builder)</span></span><span class="ln"> </span><span class="ln"><span class="c-p">$</span> claude --agent hexa-lead</span><span class="ln"><span class="c-p">&gt;</span> <span class="c-a">Add tag search to the bookmark service</span></span><span class="ln"><span class="c-b">[HEX]</span> feature-sized task and no loop gate</span><span class="ln">  recorded. Design → Decide → Gate → Build</span><span class="ln">  → Harden → hexa analyze .</span><span class="ln"><span class="c-p">&gt;</span> <span class="cur"></span></span></pre>
     </div>
   </div>
 </header>
@@ -515,9 +539,9 @@ footer .links{display:flex;gap:20px;flex-wrap:wrap}
 
     <div class="grid2 points">
       <div class="point reveal"><div class="ic">01</div><div><h3>A floor you can reproduce</h3><p class="note" style="margin-top:4px">A scaffold you can't reproduce isn't a foundation, it's a draft. The floor gate runs first because a skeleton that won't build makes everything after it meaningless.</p></div></div>
-      <div class="point reveal"><div class="ic">02</div><div><h3>Commits only on exit 0</h3><p class="note" style="margin-top:4px">hexa edits, runs your command, and commits only if it passes. Otherwise the edit reverts. A model that wanders commits nothing.</p></div></div>
+      <div class="point reveal"><div class="ic">02</div><div><h3>Commits only on a passing gate</h3><p class="note" style="margin-top:4px">hexa edits, runs your command, and commits only if it passes, with tests counted. Otherwise the edit reverts. A model that wanders commits nothing.</p></div></div>
       <div class="point reveal"><div class="ic">03</div><div><h3>Rules travel with the project</h3><p class="note" style="margin-top:4px">Every scaffold ships <code>.hexa/ADR-rules.toml</code>. It's the contract the project keeps being graded against, not a starting point you leave behind.</p></div></div>
-      <div class="point reveal"><div class="ic">04</div><div><h3>The loop is recorded</h3><p class="note" style="margin-top:4px"><code>.hexa/loop.json</code> keeps each session's decision, gate and evidence. Hooks read it, and feature-sized edits with no gate are stopped.</p></div></div>
+      <div class="point reveal"><div class="ic">04</div><div><h3>The loop is recorded</h3><p class="note" style="margin-top:4px"><code>.hexa/loop.json</code> keeps each session's decision, gate and evidence. Hooks read it, and an edit to source with no gate recorded is stopped.</p></div></div>
     </div>
   </div>
 </section>
@@ -525,87 +549,178 @@ footer .links{display:flex;gap:20px;flex-wrap:wrap}
 <section id="agent">
   <div class="wrap">
     <div class="eyebrow">How you use it</div>
-    <h2>You talk to your agent. hexa keeps it honest.</h2>
-    <p class="sub">Day to day, you don't type most of hexa's verbs. <code>hexa init</code> puts a guide, skills, two agent roles and a set of hooks into the project. You describe the change to Claude Code in plain words. The skills tell the agent which verbs to run, and the hooks stop it when it skips a step.</p>
+    <h2>You talk to the lead agent. hexa keeps it honest.</h2>
+    <p class="sub">hexa's own rule for agents is plain: route work through hexa wherever hexa has a verb, and if the verb is missing, build it. <code>hexa init</code> puts that rule into your project as a guide, seventeen skills, two agent roles and a set of hooks. You describe the work. The skills pick the verbs, and the hooks stop the agent when it skips a step.</p>
     <div class="steps">
-      <div class="step reveal"><span class="who h">YOU</span><div class="n">1</div><h3>Install</h3><p>One binary, then prerequisites, the inference server and config.</p><code>hexa bootstrap</code></div>
-      <div class="step reveal"><span class="who c">ONCE</span><div class="n">2</div><h3>Wire the project</h3><p>AGENTS.md, CLAUDE.md, hooks, 17 skills and two agent roles.</p><code>hexa init .</code></div>
+      <div class="step reveal"><span class="who h">YOU</span><div class="n">1</div><h3>Install</h3><p>The install script, then prerequisites, the inference server and config.</p><code>hexa bootstrap</code></div>
+      <div class="step reveal"><span class="who h">YOU</span><div class="n">2</div><h3>Wire the project</h3><p>AGENTS.md, CLAUDE.md, hooks, 17 skills, two agent roles, the rules file and the code graph.</p><code>hexa init .</code></div>
       <div class="step reveal"><span class="who c">START</span><div class="n">3</div><h3>Open the lead</h3><p>Claude Code with hexa's lead agent as the main thread.</p><code>claude --agent hexa-lead</code></div>
-      <div class="step reveal"><span class="who m">ASK</span><div class="n">4</div><h3>Say what you want</h3><p>"Add tag search to the bookmark service." The agent takes it from there.</p></div>
+      <div class="step reveal"><span class="who m">ASK</span><div class="n">4</div><h3>Say what you want</h3><p>"Add tag search to the bookmark service." Or just "what now?"</p></div>
     </div>
 
     <div class="agentgrid">
       <div class="grid2 installs">
-        <div class="card reveal"><h3>A guide every agent reads</h3><p><code>AGENTS.md</code> holds the rules, the pipeline and the hard limits. Codex, Cursor and Gemini read it directly; Claude Code imports it from <code>CLAUDE.md</code>. <code>hexa refresh</code> keeps it current.</p></div>
-        <div class="card reveal"><h3>Skills that load on intent</h3><p>Seventeen skills in <code>.claude/skills/</code>. Each loads when what you ask matches it: "add a feature" brings <code>/hexa-workflow</code>, "check architecture" brings <code>/hexa-analyze-arch</code>.</p></div>
-        <div class="card reveal"><h3>A lead and its builders</h3><p><code>hexa-lead</code> takes a piece of work from ADR to landed. It hands file-separable parts to <code>hexa-builder</code> agents, each in its own worktree, then reruns every gate itself.</p></div>
-        <div class="card reveal"><h3>Hooks that hold the line</h3><p>The session opens with where the work stands. A feature-sized edit with no gate is stopped. A <code>git commit</code> of source is refused and the <code>hexa do gate</code> command offered instead.</p></div>
+        <div class="card reveal"><h3>A guide that binds every agent</h3><p><code>AGENTS.md</code> holds the verbs to use, the two paths, the closing-out rules and the hard limits. Codex, Cursor and Gemini read it; Claude Code imports it from <code>CLAUDE.md</code>. The lead reads both at the start of every session.</p></div>
+        <div class="card reveal"><h3>Skills that load on what you say</h3><p>"Add a feature" or "what's next" loads <code>/hexa-workflow</code>. "Check architecture" loads <code>/hexa-analyze-arch</code>. "Run in parallel" loads <code>/hexa-parallel-agents</code>. <a href="#skills">All seventeen</a> are listed below.</p></div>
+        <div class="card reveal"><h3>A lead and its builders</h3><p><code>hexa-lead</code> chooses the work, runs it, verifies it and reports it. It does small things itself and hands file-separable parts to <code>hexa-builder</code> agents in worktrees. It never takes a builder's word: it reruns every gate.</p></div>
+        <div class="card reveal"><h3>Hooks that hold the line</h3><p>The session opens with where the work stands. An edit to source with no gate recorded is stopped. A <code>git commit</code> of source is refused, with the <code>hexa do gate</code> command that does it offered instead.</p></div>
       </div>
-      <div class="term reveal" aria-label="What the agent sees in a hexa project: the session banner and the routing hint for a feature-sized ask">
+      <div class="term reveal" aria-label="Output from a project after hexa init, shortened: the session-start banner and the routing hint for a feature-sized ask">
         <div class="bar"><i></i><i></i><i></i><span>~/code/myapp — claude --agent hexa-lead</span></div>
-<pre><span class="ln"><span class="c-d"># session start, printed by the hook</span></span><span class="ln"><span class="c-v">⬡</span>  hexa — myapp</span><span class="ln">Loop: stage decide · nothing recorded.</span><span class="ln"><span class="c-d">Design (optional) → Decide → Gate → Build → Harden</span></span><span class="ln"> </span><span class="ln"><span class="c-p">&gt;</span> <span class="c-a">Add tag search to the bookmark service:</span></span><span class="ln"><span class="c-a">  a new port, a SQLite adapter, an endpoint</span></span><span class="ln"> </span><span class="ln"><span class="c-b">[HEX]</span> feature-sized task and no loop gate</span><span class="ln">recorded. Design → Decide (ADR) → Gate</span><span class="ln">(before the code) → Build → Harden</span><span class="ln"> </span><span class="ln"><span class="c-d"># the agent loads /hexa-workflow and starts</span></span><span class="ln"><span class="c-d"># with hexa design brainstorm</span></span></pre>
+<pre><span class="ln"><span class="c-d"># the session-start hook</span></span><span class="ln"><span class="c-v">⬡</span>  hexa — myapp</span><span class="ln">Loop (myapp): stage decide · nothing</span><span class="ln">recorded. Design (optional) → Decide</span><span class="ln">→ Gate → Build → Harden.</span><span class="ln">  graph: fresh (19 nodes)</span><span class="ln"> </span><span class="ln"><span class="c-p">&gt;</span> <span class="c-a">Add tag search to the bookmark service:</span></span><span class="ln"><span class="c-a">  a new port, a SQLite adapter, an endpoint</span></span><span class="ln"> </span><span class="ln"><span class="c-d"># the prompt hook</span></span><span class="ln"><span class="c-b">[HEX]</span> feature-sized task and no loop gate</span><span class="ln">recorded. Design (`hexa design brainstorm</span><span class="ln">"&lt;idea&gt;"`, optional) → Decide (ADR in</span><span class="ln">docs/adrs/, `hexa loop adr &lt;ID&gt;`) → Gate</span><span class="ln">(`hexa loop gate '&lt;cmd&gt;'`, before the</span><span class="ln">code) → Build → Harden → `hexa analyze .`</span></pre>
+      </div>
+    </div>
+
+    <div class="grid2 orient">
+      <div class="card reveal">
+        <h3>Every session, the lead orients first</h3>
+        <p>It runs these and reads the output, never a summary from memory. <code>hexa doctor</code> names anything that stops the project orienting an agent, and that gets fixed first.</p>
+<pre>hexa status     <span class="c-d"># the loop, what is in flight, the next step</span>
+hexa finish     <span class="c-d"># every open item, with the command that closes it</span>
+hexa doctor     <span class="c-d"># can this project orient an agent?</span>
+git status --short &amp;&amp; git log --oneline -5</pre>
+      </div>
+      <div class="card reveal">
+        <h3>Then it decides what the session is for</h3>
+        <ol class="prio">
+          <li>Red on the base branch: a failing gate or red CI.</li>
+          <li>Unlanded work: uncommitted files, branches not on the base, worktrees with commits.</li>
+          <li>The open loop: a recorded gate with unchecked tasks.</li>
+          <li>Accepted ADRs not yet built, then active workplans.</li>
+          <li>Deductions in <code>hexa analyze .</code>, whoever caused them.</li>
+          <li>New work you asked for.</li>
+        </ol>
+        <p>Give it a task and it does that task. It tells you if 1 or 2 stands in the way.</p>
       </div>
     </div>
 
     <div class="hooks reveal">
       <div class="abh">Every hook <code>hexa init</code> installs</div>
       <dl>
-        <dt>Session start</dt><dd>Prints the loop, the ADR, the gate and the next step. A new session picks up the last one's work.</dd>
+        <dt>Session start</dt><dd>Prints the loop: the ADR, the gate, the stage and the next step. When this session has recorded nothing, it shows the last session's work, and <code>hexa loop resume</code> carries it in.</dd>
         <dt>Every prompt</dt><dd>A feature-sized ask with no gate recorded gets the Design → Decide → Gate path.</dd>
-        <dt>Before an edit</dt><dd>An edit for feature-sized work is stopped until a gate is recorded.</dd>
-        <dt>Before a command</dt><dd>A <code>git commit</code> of project source is refused, with the <code>hexa do gate</code> command filled in.</dd>
+        <dt>Before an edit</dt><dd>An edit to project source needs a gate recorded for the task. The agent sees the file's graph context first, the edit is checked against the layer rules and any lease, and it is told when another live session touched the file.</dd>
+        <dt>Before a command</dt><dd>A <code>git commit</code> of project source is refused, with the <code>hexa do gate</code> command filled in. Docs, ADRs and specs commit normally.</dd>
         <dt>Before a subagent</dt><dd>A code-writing subagent has to run in its own worktree.</dd>
-        <dt>On stop</dt><dd>The session is sent back while its own work is open: uncommitted files, its checklist, its branch, its ADR.</dd>
+        <dt>On stop</dt><dd>The session is sent back while its own work is open: files it touched and didn't commit, its checklist, its branch, its ADR.</dd>
         <dt>Status line</dt><dd>One line of loop state, always on screen.</dd>
+      </dl>
+    </div>
+    <p class="note">Keeping it current: <code>hexa self-update</code>, then <code>hexa refresh</code> for the managed sections of AGENTS.md and CLAUDE.md, and <code>hexa skill sync --update</code> for the skills and roles. Or ask the agent to "update hexa".</p>
+  </div>
+</section>
+
+<section id="skills" class="alt">
+  <div class="wrap">
+    <div class="eyebrow">Skills</div>
+    <h2>Say it, and the skill loads.</h2>
+    <p class="sub">Each skill names the asks it answers. What you say decides which one the agent loads, and the skill says which verbs to run. They live in <code>.claude/skills/</code>; <code>hexa skill list</code> shows them.</p>
+    <div class="grid2 sklist">
+      <dl class="card reveal">
+        <dt><code>/hexa-workflow</code></dt><dd>"Add a feature", "implement this decision", "write the spec", "what's next", "where does the work stand", "remember this", "is this claim true", "what has inference cost"</dd>
+        <dt><code>/hexa-scaffold</code></dt><dd>"Create a hexa project", "scaffold", "new ports and adapters project"</dd>
+        <dt><code>/hexa-project-output</code></dt><dd>Always loaded when an agent creates a project: a README and a start script come with the code</dd>
+        <dt><code>/hexa-generate</code></dt><dd>"Generate adapter", "implement port", "create adapter"</dd>
+        <dt><code>/hexa-parallel-agents</code></dt><dd>"Run in parallel", "use multiple agents", "fan out", "split this up"</dd>
+        <dt><code>/hexa-git-effects</code></dt><dd>"What will this commit", "is it safe to run harden now", "hexa lost my change", "undo a hexa commit"</dd>
+        <dt><code>/hexa-analyze-arch</code></dt><dd>"Check architecture", "find dead code", "validate boundaries", "detect circular dependencies"</dd>
+        <dt><code>/hexa-analyze-deps</code></dt><dd>"What libraries should I use", "recommend tech stack", "how should components communicate"</dd>
+        <dt><code>/hexa-review-gate</code></dt><dd>"Review this PR", "set up code review", "add an approval gate", "who approves", "ship this change"</dd>
+      </dl>
+      <dl class="card reveal">
+        <dt><code>/hexa-adr-create</code></dt><dd>A new decision record, with a consumer map for anything it modifies or deletes</dd>
+        <dt><code>/hexa-adr-search</code></dt><dd>Find decisions by keyword, status or date</dd>
+        <dt><code>/hexa-adr-status</code></dt><dd>Stale, abandoned or conflicting decisions</dd>
+        <dt><code>/hexa-adr-review</code></dt><dd>Check a diff against the accepted decisions</dd>
+        <dt><code>/hexa-status-summary</code></dt><dd>Progress across every ADR: shipped, in the pipeline, and the grade</dd>
+        <dt><code>/hexa-summarize</code></dt><dd>"Summarize project", "what does this project do", "generate context"</dd>
+        <dt><code>/hexa-inference</code></dt><dd>"Set up a model", "configure inference", "which model", "benchmark models"</dd>
+        <dt><code>/hexa-maintain</code></dt><dd>"Is hexa up to date", "update hexa", "refresh CLAUDE.md", "sync the skills", "check the docs", "run the checks"</dd>
       </dl>
     </div>
   </div>
 </section>
 
-<section id="workflow" class="alt">
+<section id="workflow">
   <div class="wrap">
     <div class="eyebrow">The workflow</div>
-    <h2>One change, from the first ask to the merge.</h2>
-    <p class="sub">What you say, which skill takes it, and the verbs the agent runs underneath. The <span class="who h inl">YOU</span> steps are the ones no agent can take for you. A small fix skips to the gate: the agent records one, makes the edit and commits it with <code>hexa do gate</code>.</p>
+    <h2>Two paths, picked by what the change is.</h2>
+    <p class="sub">A fix or one behaviour takes the short path. Anything that adds a port, an adapter or a dependency, or that an ADR decides, takes the long one. Either way the gate is written before the code, and nothing is committed on red. The <span class="who h inl">YOU</span> steps are the ones no agent takes for you.</p>
+
+    <div class="wfsmall reveal">
+      <div><div class="k">PATH 1</div><h3>A small change</h3><p class="say">"Pagination adds an empty page when the split is even. Fix it."</p><p>No new port, adapter or dependency. The agent records the gate, makes the edit itself or has a model make it with <code>hexa do run</code>, and commits only the files it names, only on a passing gate.</p><div class="sk">/hexa-workflow</div></div>
+<pre>hexa loop gate 'cargo test'
+<span class="c-d"># the edit</span>
+hexa do gate --files src/domain/paging.rs \
+  -e 'cargo test' \
+  -m 'paging: an even split adds no empty page'</pre>
+    </div>
+
+    <div class="k wfk">PATH 2 · An ADR-backed feature</div>
     <ol class="wf">
-      <li class="wfs reveal"><div class="wfn">01</div><div><h3>Set up <span class="who h">YOU</span></h3><p>Install, then wire the project once. Ask the agent to "set up a model" or "update hexa" later.</p><div class="sk">/hexa-inference · /hexa-maintain</div></div><pre>hexa bootstrap
-hexa init .
-hexa doctor</pre></li>
-      <li class="wfs reveal"><div class="wfn">02</div><div><h3>Start a project</h3><p class="say">"Scaffold a bookmark service in Rust: SQLite store, HTTP API, tag search."</p><div class="sk">/hexa-scaffold · /hexa-project-output</div></div><pre>hexa init ./myapp --scaffold --lang rust
-hexa scaffold "&lt;intent&gt;" --target ./myapp --lang rust --grade A</pre></li>
-      <li class="wfs reveal"><div class="wfn">03</div><div><h3>Orient</h3><p class="say">"What's next?" The session-start hook has already printed where things stand.</p><div class="sk">/hexa-workflow · /hexa-status-summary · /hexa-summarize</div></div><pre>hexa status
-hexa go
-hexa graph context &lt;path&gt;</pre></li>
-      <li class="wfs reveal"><div class="wfn">04</div><div><h3>Design <span class="who h">YOU</span></h3><p class="say">"Add tag search to the bookmark service."</p><p>The prompt hook flags it as feature-sized. The agent drafts a design and has reviewers who never saw the draft attack it. You settle it by committing the draft.</p><div class="sk">/hexa-workflow</div></div><pre>hexa design brainstorm "&lt;idea&gt;"
+      <li class="wfs reveal"><div class="wfn">01</div><div><h3>Before the first edit</h3><p class="say">"Add tag search to the bookmark service."</p><p>The agent checks which decisions are built and who holds which paths, searches past lessons, then claims its task and paths. A claim made after the work held nothing.</p><div class="sk">/hexa-workflow</div></div><pre>hexa adr board
+hexa agent list
+hexa memory search &lt;topic&gt;
+hexa agent register --task &lt;name&gt; --lease &lt;path&gt;</pre></li>
+      <li class="wfs reveal"><div class="wfn">02</div><div><h3>Design, optional <span class="who h">YOU</span></h3><p>For a feature-sized change: the agent drafts with the project's context, and reviewers that see only the draft attack it. You settle the design by committing the draft.</p><div class="sk">/hexa-workflow</div></div><pre>hexa design brainstorm "&lt;idea&gt;"
 hexa design draft
 hexa design review &lt;draft&gt;
-hexa design resolve &lt;report&gt; --accept &lt;ids&gt;</pre></li>
-      <li class="wfs reveal"><div class="wfn">05</div><div><h3>Decide and claim</h3><p>The committed design becomes a proposed ADR. The agent records it and claims the paths it will edit.</p><div class="sk">/hexa-adr-create · /hexa-adr-search · /hexa-analyze-deps</div></div><pre>hexa design adr &lt;draft&gt;
-hexa loop adr ADR-&lt;id&gt;
-hexa agent register --task &lt;name&gt; --lease &lt;path&gt;</pre></li>
-      <li class="wfs reveal"><div class="wfn">06</div><div><h3>Spec <span class="who h">YOU</span></h3><p>The agent drafts scenarios from the ADR and its ports, never the code, then stops and asks. You read them and accept. No agent runs this step.</p><div class="sk">/hexa-workflow</div></div><pre>hexa spec draft ADR-&lt;id&gt;
+hexa design resolve &lt;report&gt; --accept &lt;ids&gt;
+git commit &lt;draft&gt;           <span class="c-a"># you</span>
+hexa design adr &lt;draft&gt;</pre></li>
+      <li class="wfs reveal"><div class="wfn">03</div><div><h3>Decide</h3><p>An ADR with numbered decisions, naming the port and domain files it decides. The agent searches first, because the decision may already exist.</p><div class="sk">/hexa-adr-create · /hexa-adr-search · /hexa-analyze-deps</div></div><pre>hexa adr search &lt;topic&gt;
+hexa adr doctor
+hexa loop adr ADR-&lt;id&gt;</pre></li>
+      <li class="wfs reveal"><div class="wfn">04</div><div><h3>Spec <span class="who h">YOU</span></h3><p>Scenarios from the ADR and its ports, never the code, written by a model that can't read the code. Then the agent stops and asks. You accept; an agent never does.</p><div class="sk">/hexa-workflow</div></div><pre>hexa spec draft ADR-&lt;id&gt;
 hexa spec check ADR-&lt;id&gt;
+hexa spec show ADR-&lt;id&gt;
 hexa spec accept ADR-&lt;id&gt;   <span class="c-a"># you</span></pre></li>
-      <li class="wfs reveal"><div class="wfn">07</div><div><h3>Gate</h3><p>One sealed test per scenario, each failing before the code exists, recorded as the gate.</p><div class="sk">/hexa-workflow</div></div><pre>hexa spec tests ADR-&lt;id&gt; --crate &lt;dir&gt;
-hexa loop gate "hexa spec verify ADR-&lt;id&gt;"</pre></li>
-      <li class="wfs reveal"><div class="wfn">08</div><div><h3>Build</h3><p>The lead builds, or splits the work across builders in worktrees. Nothing commits on red, and the hooks refuse a hand commit of source.</p><div class="sk">/hexa-generate · /hexa-parallel-agents · /hexa-git-effects</div></div><pre>hexa do run "&lt;task&gt;" --file &lt;f&gt; --evidence "&lt;cmd&gt;"
-hexa do gate --files &lt;f&gt; -e "&lt;cmd&gt;" -m "&lt;message&gt;"
-hexa build "&lt;challenge&gt;" --target &lt;dir&gt; --gate "&lt;cmd&gt;"</pre></li>
-      <li class="wfs reveal"><div class="wfn">09</div><div><h3>Harden and grade</h3><p class="say">"Check the architecture." "Review this against the ADRs."</p><div class="sk">/hexa-analyze-arch · /hexa-adr-review</div></div><pre>hexa harden &lt;path&gt; --gate "&lt;cmd&gt;"
-hexa analyze . --grade A --exit-code
-hexa gate coverage --gate "&lt;cmd&gt;"</pre></li>
-      <li class="wfs reveal"><div class="wfn">10</div><div><h3>Ship <span class="who h">YOU</span></h3><p>The agent proves it and prepares the pull request. It sends only when you say so, and the merge is yours.</p><div class="sk">/hexa-review-gate · /hexa-workflow</div></div><pre>hexa spec verify --ci
+      <li class="wfs reveal"><div class="wfn">05</div><div><h3>Seal, gate, list the steps</h3><p>One test per scenario, each failing before the code exists, then sealed. The gate is recorded and the checklist becomes the progress report.</p><div class="sk">/hexa-workflow</div></div><pre>hexa spec tests ADR-&lt;id&gt; --crate &lt;dir&gt;
+hexa loop gate "hexa spec verify ADR-&lt;id&gt;"
+hexa loop task add "&lt;step&gt;"</pre></li>
+      <li class="wfs reveal"><div class="wfn">06</div><div><h3>Build</h3><p>The lead builds, or splits the work by file across builders in worktrees. Builders commit with <code>--no-land</code>; the lead cherry-picks and reruns every gate itself.</p><div class="sk">/hexa-parallel-agents · /hexa-git-effects · /hexa-generate</div></div><pre>hexa do run "&lt;task&gt;" --file &lt;f&gt; --evidence "&lt;cmd&gt;"
+hexa do gate --files &lt;f&gt; -e "&lt;cmd&gt;" -m "&lt;msg&gt;"
+hexa loop task done &lt;n&gt;</pre></li>
+      <li class="wfs reveal"><div class="wfn">07</div><div><h3>Harden and grade</h3><p>An adversarial hunt with every fix gated, then the grade. A grade below the floor is the agent's to clear, whoever caused it.</p><div class="sk">/hexa-analyze-arch · /hexa-adr-review</div></div><pre>hexa harden &lt;path&gt; --gate "&lt;cmd&gt;"
+hexa analyze .</pre></li>
+      <li class="wfs reveal"><div class="wfn">08</div><div><h3>Ship <span class="who h">YOU</span></h3><p>The agent proves it, checks the docs still describe the code, and writes the evidence into the ADR. It commits and pushes only when you asked it to land the work. The pull request carries the ADR's <code>**Built:**</code> line. <code>hexa pr open</code> prints what it would send; <code>--send</code> waits for your word, and the merge is yours.</p><div class="sk">/hexa-review-gate · /hexa-workflow</div></div><pre>hexa spec verify --ci
+hexa spec verify --prove ADR-&lt;id&gt;
 hexa drift --since &lt;base&gt;
 hexa loop stage done
-hexa pr open --send   <span class="c-a"># on your word</span></pre></li>
-      <li class="wfs reveal"><div class="wfn">11</div><div><h3>Close out</h3><p>The stop hook sends the session back while its own work is open. The agent releases its claim and writes down what is left.</p><div class="sk">/hexa-workflow</div></div><pre>hexa agent report --id &lt;id&gt; --outcome passed
-hexa finish
+hexa pr open --send          <span class="c-a"># on your word</span></pre></li>
+      <li class="wfs reveal"><div class="wfn">09</div><div><h3>Close out</h3><p>When the work merges, the board must show it built. Before reporting, every open item is written down as a workplan or an ADR, not left in the message, and the claim is closed. The stop hook sends the session back until it is.</p><div class="sk">/hexa-workflow</div></div><pre>hexa adr board
+hexa plan draft "&lt;what is left&gt;"
+hexa agent report --id &lt;id&gt; --outcome passed --commit &lt;sha&gt;
 hexa memory store lesson:&lt;topic&gt; "&lt;text&gt;"</pre></li>
     </ol>
+
+    <div class="grid2 wfend">
+      <div class="card reveal">
+        <h3>What you get back</h3>
+        <p>The lead ends each piece of work with four parts, in order, and no menu of options: it takes the next item itself.</p>
+        <ul class="tick">
+          <li><b>Shipped:</b> what changed, the commits, the remote head it read.</li>
+          <li><b>Evidence:</b> each check, its command and its result, with test counts from the run on the pushed head.</li>
+          <li><b>Not done:</b> every skipped step and unverified claim, with the command that would settle it.</li>
+          <li><b>Next:</b> the one highest-value action.</li>
+        </ul>
+      </div>
+      <div class="card reveal">
+        <h3>What "done" means to it</h3>
+        <ul class="tick">
+          <li>The recorded gate passes with test counts. Zero tests is a failure.</li>
+          <li>The full gate passes on the pushed head, where AGENTS.md says builds run.</li>
+          <li><code>hexa spec verify</code> passes.</li>
+          <li>The branch is pushed and CI is green on that exact head.</li>
+          <li>The ADR describes what was built, and docs about removed behaviour are gone.</li>
+          <li>The report lists what isn't done.</li>
+        </ul>
+      </div>
+    </div>
   </div>
 </section>
 
-<section id="spec">
+<section id="spec" class="alt">
   <div class="wrap">
     <div class="eyebrow">Specs that can fail</div>
     <h2>A decision becomes sealed tests before any code exists.</h2>
@@ -619,7 +734,7 @@ hexa memory store lesson:&lt;topic&gt; "&lt;text&gt;"</pre></li>
   </div>
 </section>
 
-<section id="quickstart" class="alt">
+<section id="quickstart">
   <div class="wrap">
     <div class="eyebrow">By hand</div>
     <h2>The same verbs, without an agent.</h2>
@@ -647,8 +762,10 @@ hexa memory store lesson:&lt;topic&gt; "&lt;text&gt;"</pre></li>
       <div class="tabpanel" id="t2" role="tabpanel" aria-labelledby="b2" hidden>
         <div class="code"><button class="cp">Copy</button><pre><span class="c-p">$</span> hexa do run <span class="c-a">"make add() return a + b, not a - b"</span> \
     --file src/lib.rs \
-    --evidence <span class="c-b">"cargo test --test add"</span></pre></div>
-        <aside><h3>Commits only on exit 0</h3><p>hexa edits the file, runs the command, and commits only if it exits 0. Otherwise the edit reverts.</p></aside>
+    --evidence <span class="c-b">"cargo test --test add"</span>
+<span class="c-d"># you made the edit yourself: commit it through the gate</span>
+<span class="c-p">$</span> hexa do gate --files src/lib.rs     -e <span class="c-b">"cargo test --test add"</span> -m <span class="c-a">"add: return a + b"</span></pre></div>
+        <aside><h3>Commits only on a passing gate</h3><p><code>do run</code> has a model make the edit; <code>do gate</code> takes yours. Either commits only the files it names, and only when the test runner reports passing tests. Zero tests is a failure, and a command that runs no tests is declared <code>--uncounted</code>.</p></aside>
       </div>
       <div class="tabpanel" id="t3" role="tabpanel" aria-labelledby="b3" hidden>
         <div class="code"><button class="cp">Copy</button><pre><span class="c-p">$</span> hexa analyze .                        <span class="c-d"># grade + rule violations</span>
@@ -688,7 +805,7 @@ hexa memory store lesson:&lt;topic&gt; "&lt;text&gt;"</pre></li>
   </div>
 </section>
 
-<section id="verbs">
+<section id="verbs" class="alt">
   <div class="wrap">
     <div class="eyebrow">Reference</div>
     <h2>Forty verbs, one binary.</h2>
@@ -756,7 +873,7 @@ hexa memory store lesson:&lt;topic&gt; "&lt;text&gt;"</pre></li>
   </div>
 </section>
 
-<section id="hexagonal" class="alt">
+<section id="hexagonal">
   <div class="wrap hexwrap">
     <div class="reveal"><svg class="hexsvg" viewBox="-50 0 640 545" role="img" aria-labelledby="hxt"><title id="hxt">Four concentric layers: adapters outside, then use cases, then ports, with the domain at the centre. Every dependency points inward.</title><defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c9d4ff"/></marker><radialGradient id="core" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#bc8cff" stop-opacity=".55"/><stop offset="1" stop-color="#6a5cff" stop-opacity=".15"/></radialGradient></defs><g class="ring" data-layer="adapters"><polygon points="270.0,30.0 477.8,150.0 477.8,390.0 270.0,510.0 62.2,390.0 62.2,150.0" fill="#58a6ff" fill-opacity="0.05" stroke="#58a6ff" stroke-opacity=".55" stroke-width="1.5"/></g><g class="ring" data-layer="usecases"><polygon points="270.0,92.0 424.2,181.0 424.2,359.0 270.0,448.0 115.8,359.0 115.8,181.0" fill="#7f9cff" fill-opacity="0.08" stroke="#7f9cff" stroke-opacity=".55" stroke-width="1.5"/></g><g class="ring" data-layer="ports"><polygon points="270.0,152.0 372.2,211.0 372.2,329.0 270.0,388.0 167.8,329.0 167.8,211.0" fill="#a294ff" fill-opacity="0.12" stroke="#a294ff" stroke-opacity=".55" stroke-width="1.5"/></g><g class="ring" data-layer="domain"><polygon points="270.0,210.0 322.0,240.0 322.0,300.0 270.0,330.0 218.0,300.0 218.0,240.0" fill="url(#core)" fill-opacity="1" stroke="#bc8cff" stroke-opacity=".55" stroke-width="1.5"/></g><text class="rl" data-layer="adapters" x="270" y="66.0" text-anchor="middle">ADAPTERS</text><text class="rl" data-layer="usecases" x="270" y="127.0" text-anchor="middle">USE CASES</text><text class="rl" data-layer="ports" x="270" y="186.0" text-anchor="middle">PORTS</text><text class="rl core" x="270" y="276" text-anchor="middle">DOMAIN</text><text class="sl" x="5" y="264" text-anchor="middle">primary</text><text class="sl2" x="5" y="282" text-anchor="middle">CLI · HTTP</text><text class="sl" x="535" y="264" text-anchor="middle">secondary</text><text class="sl2" x="535" y="282" text-anchor="middle">DB · LLM</text><line class="arw" x1="86.4" y1="376.0" x2="209.4" y2="305.0" marker-end="url(#ah)"/><line class="arw" x1="86.4" y1="164.0" x2="209.4" y2="235.0" marker-end="url(#ah)"/><line class="arw" x1="453.6" y1="376.0" x2="330.6" y2="305.0" marker-end="url(#ah)"/><line class="arw" x1="453.6" y1="164.0" x2="330.6" y2="235.0" marker-end="url(#ah)"/><line class="arw" x1="270.0" y1="482.0" x2="270.0" y2="340.0" marker-end="url(#ah)"/><text class="sl2" x="270" y="534" text-anchor="middle">every arrow points inward</text></svg></div>
     <div>
@@ -776,7 +893,7 @@ hexa memory store lesson:&lt;topic&gt; "&lt;text&gt;"</pre></li>
   </div>
 </section>
 
-<section id="loop">
+<section id="loop" class="alt">
   <div class="wrap loopwrap">
     <div>
       <div class="eyebrow">The agent loop</div>
@@ -788,7 +905,7 @@ hexa memory store lesson:&lt;topic&gt; "&lt;text&gt;"</pre></li>
   </div>
 </section>
 
-<section id="languages" class="alt">
+<section id="languages">
   <div class="wrap">
     <div class="eyebrow">Why Rust, Go and TypeScript</div>
     <h2>Each has a compiler, and a compiler is a gate.</h2>
@@ -802,7 +919,7 @@ hexa memory store lesson:&lt;topic&gt; "&lt;text&gt;"</pre></li>
   </div>
 </section>
 
-<section id="evidence">
+<section id="evidence" class="alt">
   <div class="wrap">
     <div class="eyebrow">Evidence</div>
     <h2>Seven projects, each from one sentence.</h2>
@@ -825,7 +942,7 @@ hexa memory store lesson:&lt;topic&gt; "&lt;text&gt;"</pre></li>
   </div>
 </section>
 
-<section id="models" class="alt">
+<section id="models">
   <div class="wrap">
     <div class="eyebrow">Local models</div>
     <h2>Local models have a ceiling, and it depends on the language.</h2>
@@ -844,7 +961,7 @@ hexa memory store lesson:&lt;topic&gt; "&lt;text&gt;"</pre></li>
   </div>
 </section>
 
-<section id="architecture">
+<section id="architecture" class="alt">
   <div class="wrap archwrap">
     <div>
       <div class="eyebrow">Architecture</div>
@@ -876,7 +993,7 @@ hexa memory store lesson:&lt;topic&gt; "&lt;text&gt;"</pre></li>
   </div>
 </section>
 
-<section id="built-with" class="alt">
+<section id="built-with">
   <div class="wrap">
     <div class="eyebrow">Built with hexa</div>
     <h2>The badge says how it was made. CI keeps the grade true.</h2>
@@ -895,7 +1012,7 @@ hexa memory store lesson:&lt;topic&gt; "&lt;text&gt;"</pre></li>
   </div>
 </section>
 
-<section id="limits">
+<section id="limits" class="alt">
   <div class="wrap">
     <div class="eyebrow">Limits</div>
     <h2>What it doesn't do yet.</h2>
