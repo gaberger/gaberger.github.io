@@ -813,19 +813,19 @@ hexa memory store lesson:&lt;topic&gt; "&lt;text&gt;"</pre></li>
     <div class="grid3 verbs">
       <div class="card vg reveal"><h3>Set up and orient</h3><dl>
         <dt><code>bootstrap</code></dt><dd>Prerequisites, services, models and config.</dd>
-        <dt><code>init</code></dt><dd><code>.hexa/</code>, CLAUDE.md, hooks and skills; <code>--scaffold</code> adds a runnable skeleton.</dd>
+        <dt><code>init</code></dt><dd><code>.hexa/</code>, AGENTS.md, CLAUDE.md, hooks, skills and the lead and builder roles; <code>--scaffold</code> adds a runnable skeleton.</dd>
         <dt><code>doctor</code></dt><dd>PATH, toolchain, inference, and whether this binary is behind.</dd>
         <dt><code>self-update</code></dt><dd>Install the newest published release.</dd>
         <dt><code>status</code></dt><dd>The loop, what is in flight, and the next step.</dd>
         <dt><code>go</code></dt><dd>The next step alone.</dd>
         <dt><code>finish</code></dt><dd>Every open item, with the command that closes it.</dd>
         <dt><code>hey</code></dt><dd>Plain English in; hexa picks the verb, shows it, runs it on confirmation.</dd>
-        <dt><code>refresh</code></dt><dd>Rewrite hexa's sections of CLAUDE.md in place.</dd>
+        <dt><code>refresh</code></dt><dd>Rewrite hexa's sections of AGENTS.md and CLAUDE.md in place.</dd>
         <dt><code>config</code></dt><dd>Inference providers and model tiers.<span class="subs">inference · model</span></dd>
       </dl></div>
       <div class="card vg reveal"><h3>Make code</h3><dl>
         <dt><code>scaffold</code></dt><dd>A described project on a deterministic skeleton, gated on the build and the grade.</dd>
-        <dt><code>do</code></dt><dd>One gated change: commits only on exit 0.<span class="subs">run · apply · gate · runs</span></dd>
+        <dt><code>do</code></dt><dd>One gated change: commits only on a passing gate.<span class="subs">run · apply · gate · runs</span></dd>
         <dt><code>build</code></dt><dd>Diverge, red-team, synthesize, then build to a gate.</dd>
         <dt><code>harden</code></dt><dd>Hunt a target for bugs, verify each, fix under a gate.</dd>
         <dt><code>api</code></dt><dd>OpenAPI from tagged driving ports, and the HTTP adapter that serves them.<span class="subs">spec · check · test · adapter · list</span></dd>
@@ -856,7 +856,7 @@ hexa memory store lesson:&lt;topic&gt; "&lt;text&gt;"</pre></li>
       <div class="card vg reveal"><h3>Forge</h3><dl>
         <dt><code>forge</code></dt><dd>Record a host and check this repository's target.<span class="subs">add · status</span></dd>
         <dt><code>issue</code></dt><dd>File recorded bugs and gaps as issues, once each.<span class="subs">file · sync</span></dd>
-        <dt><code>pr</code></dt><dd>Open a pull request for the pushed branch.<span class="subs">open</span></dd>
+        <dt><code>pr</code></dt><dd>A pull request for the pushed branch: prints what it would send; <code>--send</code> sends it.<span class="subs">open</span></dd>
       </dl><p class="vnote">Each prints what it would send, and sends nothing without <code>--send</code>.</p></div>
       <div class="card vg reveal"><h3>Measure</h3><dl>
         <dt><code>bench</code></dt><dd>Which models pass the agent loop here.<span class="subs">agentic</span></dd>
