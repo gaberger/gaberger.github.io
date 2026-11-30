@@ -218,6 +218,27 @@
           ]
         },
         {
+          "name": "Libtt",
+          "owner": "Philipp Moritz, Sarah Dong",
+          "tags": [
+            "New Nov 30, 2026",
+            "Runs on our QuietBox 2"
+          ],
+          "summary": "One shared library (libtt.so) that makes Tenstorrent chips look like a TPU to XLA: JAX runs directly, PyTorch runs through torch_tpu, and SGLang serves models on it. Bundles tt-xla, tt-mlir and tt-metal with fixes and new compiler optimizations. Validated on a 4-chip Blackhole QuietBox: Qwen3-8B across 2 chips decodes about 50 tok/s. Paper also runs TorchTitan fine-tuning and Miles RL.",
+          "license": "No license file (caution)",
+          "stars": "19 (Nov 30, 2026)",
+          "links": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/pcmoritz/libtt"
+            },
+            {
+              "label": "Paper",
+              "url": "https://arxiv.org/abs/2611.34273"
+            }
+          ]
+        },
+        {
           "name": "Flide",
           "owner": "OmniJev",
           "tags": [
