@@ -46,13 +46,17 @@
             "Wafer-scale inference",
             "Watch"
           ],
-          "summary": "Wafer Scale Engine chips and the Cerebras Inference Cloud, the speed leader for token output. IPO'd May 15, 2026 at $185 (raised ~$6.2B); trading near $109, about $26B, by mid-Nov. Q3 2026: record $210.8M GAAP revenue (core $230.9M), cloud revenue up 265%, 700 MW of capacity under contract, Q4 guide ~$320M. Hyperscaler wins: Microsoft (signed Oct 2026, revenue from Q1 2027) and Oracle Cloud; OpenAI capacity deal. Nov 17, 2026: disaggregated inference in production, with GPUs doing prefill and Cerebras doing decode for 5x more tokens per megawatt.",
+          "summary": "Wafer Scale Engine chips and the Cerebras Inference Cloud, the speed leader for token output. IPO'd May 15, 2026 at $185 (raised ~$6.2B); trading near $109, about $26B, by mid-Nov. Q3 2026: record $210.8M GAAP revenue (core $230.9M), cloud revenue up 265%, 700 MW of capacity under contract, Q4 guide ~$320M. Hyperscaler wins: Microsoft (signed Oct 2026, revenue from Q1 2027) and Oracle Cloud; OpenAI capacity deal. Nov 17, 2026: disaggregated inference in production, with GPUs doing prefill and Cerebras doing decode for 5x more tokens per megawatt. Dec 1, 2026: multiyear NVIDIA collaboration for agentic inference: GB300 NVL72 racks do prompt processing, CS-3 does token generation, coordinated by NVIDIA Dynamo; in Cerebras Cloud this year, 2027 roadmap adds Vera Rubin NVL72 with CS-4 and CS-5. Stock up ~17% premarket (~$116).",
           "license": "Proprietary",
-          "stars": "Public: CBRS, ~$26B mkt cap (Nov 17, 2026)",
+          "stars": "Public: CBRS, ~$116 premarket (Dec 1, 2026)",
           "links": [
             {
               "label": "Site",
               "url": "https://www.cerebras.ai/"
+            },
+            {
+              "label": "NVIDIA collaboration",
+              "url": "https://investors.cerebras.ai/news-releases/news-release-details/cerebras-and-nvidia-collaborate-accelerate-agentic-inference"
             },
             {
               "label": "Disaggregated inference",
