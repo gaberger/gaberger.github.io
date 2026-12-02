@@ -1012,6 +1012,26 @@
       "name": "Multi-agent orchestration",
       "projects": [
         {
+          "name": "Agent Swarm",
+          "owner": "desplega-ai",
+          "tags": [
+            "New Dec 2, 2026"
+          ],
+          "summary": "Self-hosted AI company operating system: a lead agent takes work from Slack, repos, issue trackers, email or API and delegates to Claude Code/Codex workers in isolated Docker containers, with shared memory, schedules, deferred tasks and review gates. Same Router/Worker family as dsh-superagent.",
+          "license": "MIT",
+          "stars": "1.2k (Dec 2, 2026)",
+          "links": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/desplega-ai/agent-swarm"
+            },
+            {
+              "label": "Docs",
+              "url": "https://docs.agent-swarm.dev"
+            }
+          ]
+        },
+        {
           "name": "Hub (Icons8)",
           "owner": "icons8",
           "tags": [
