@@ -73,6 +73,23 @@
           ]
         },
         {
+          "name": "DeepInfer",
+          "owner": "DeepSeek",
+          "tags": [
+            "New Dec 3, 2026",
+            "DeepSeek"
+          ],
+          "summary": "DeepSeek's production inference framework, open-sourced for V4.1-Flash: attention DP, MoE EP+EPLB, DSpark speculative verification, async scheduler, batch-invariant decoding. NVIDIA SM100 and Ascend 950 only; KV cache, P/D disaggregation and load balancing not included.",
+          "license": "Apache-2.0",
+          "stars": "27.6k (Dec 3, 2026)",
+          "links": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/deepseek-ai/DeepInfer"
+            }
+          ]
+        },
+        {
           "name": "Cerebras disaggregated inference",
           "owner": "Cerebras Systems",
           "tags": [
