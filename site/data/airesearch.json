@@ -884,6 +884,22 @@
       "name": "Open-weight models",
       "projects": [
         {
+          "name": "Qwen4-35B-A3B",
+          "owner": "Alibaba Qwen",
+          "tags": [
+            "New Dec 4, 2026"
+          ],
+          "summary": "First open Qwen4 (HF Dec 2, 2026): 35B MoE, 3B active (+20B n-gram embedding, 2B MTP), 1M context, vision, linear+sparse hybrid attention, agentic focus. Small enough for a 128GB Halo box and plausible on QuietBox 2 (no Tenstorrent bring-up confirmed).",
+          "license": "Apache-2.0",
+          "stars": "3.1k HF likes (Dec 4, 2026)",
+          "links": [
+            {
+              "label": "Hugging Face",
+              "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+            }
+          ]
+        },
+        {
           "name": "Tencent Hy4",
           "owner": "Tencent",
           "tags": [
@@ -1028,6 +1044,26 @@
       "id": "multi-agent",
       "name": "Multi-agent orchestration",
       "projects": [
+        {
+          "name": "OpenWorker",
+          "owner": "andrewyng",
+          "tags": [
+            "New Dec 4, 2026"
+          ],
+          "summary": "Andrew Ng's open desktop AI coworker plus a Rust/TypeScript Harness SDK (agent loop, sub-agents, teams, durable sessions). Governance-first: hard-floor human-only actions, earned-autonomy approval ladder, audit trail of every tool call, unattended runs park asks in an inbox, commands can run in an NVIDIA OpenShell sandbox. Delegate from Slack, schedules, local models via Ollama/llama.cpp/vLLM. Same approve-before-act family as OpenBot.",
+          "license": "MIT",
+          "stars": "20.2k (Dec 4, 2026)",
+          "links": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/andrewyng/openworker"
+            },
+            {
+              "label": "Site",
+              "url": "https://openworker.com"
+            }
+          ]
+        },
         {
           "name": "Agent Swarm",
           "owner": "desplega-ai",
