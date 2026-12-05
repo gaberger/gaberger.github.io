@@ -1045,6 +1045,26 @@
       "name": "Multi-agent orchestration",
       "projects": [
         {
+          "name": "Restate Harness",
+          "owner": "restatedev",
+          "tags": [
+            "New Dec 5, 2026"
+          ],
+          "summary": "Durable-execution agent harness (TypeScript) from Restate, built for always-on agents that react to events (schedules, Slack/GitHub webhooks, user messages). The whole stack, control plane, per-tenant concurrency limits, prompt queuing, sub-agent routing, approvals that suspend, background tools, runs on one journaled runtime: ~516 lines of durability code. Terminal-Bench 2.1: 75.5% with DeepSeek-V4.1-Flash, on par with Codex and Claude Code. Router/Worker-style design with crash recovery built in.",
+          "license": "MIT",
+          "stars": "15 (Dec 5, 2026; Restate runtime 4.8k)",
+          "links": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/restatedev/harness"
+            },
+            {
+              "label": "Blog",
+              "url": "https://restate.dev/blog/restate-harness"
+            }
+          ]
+        },
+        {
           "name": "OpenWorker",
           "owner": "andrewyng",
           "tags": [
