@@ -1045,6 +1045,23 @@
       "name": "Multi-agent orchestration",
       "projects": [
         {
+          "name": "Ramp Glass: Table Stakes for Proactive Agents",
+          "owner": "Ramp",
+          "tags": [
+            "New Dec 6, 2026",
+            "Article"
+          ],
+          "summary": "Design write-up from Ramp's always-on agent Glass (not open source; waitlist). Triggers feed an Inbox of subscriptions, a Handler routes to code or a Worker (async session with scoped identity), results go to an Outbox, and Work Items plus Memory hold state. Four autonomy levels (Notice, Prepare, Act, Digital Employee) and 'the bottleneck should be you': agents prompt humans to approve. Same Router/Worker pattern as dsh-superagent, with an approval-first outbox.",
+          "license": "Article (not open source)",
+          "stars": "n/a (Dec 4, 2026)",
+          "links": [
+            {
+              "label": "Article",
+              "url": "https://glass.ramp.com/news/table-stakes-for-proactive-agents"
+            }
+          ]
+        },
+        {
           "name": "Restate Harness",
           "owner": "restatedev",
           "tags": [
