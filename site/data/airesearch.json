@@ -39,6 +39,27 @@
           ]
         },
         {
+          "name": "Magnitude",
+          "owner": "magnitudedev",
+          "tags": [
+            "New Dec 7, 2026",
+            "MoE offload"
+          ],
+          "summary": "Inference engine that tiers sparse MoE experts across GPU VRAM, RAM and NVMe with predictive prefetch, per-chip kernel autotuning and speculative drafters. Runs Qwen 3.8 Flash Next and DeepSeek V4.1 Flash on Mac, NVIDIA, AMD, Intel or CPU; one-click hookup for coding agents. FreeToken-like.",
+          "license": "Apache-2.0",
+          "stars": "11.1k (Dec 7, 2026)",
+          "links": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/magnitudedev/magnitude"
+            },
+            {
+              "label": "Site",
+              "url": "https://magnitude.dev"
+            }
+          ]
+        },
+        {
           "name": "Cerebras",
           "owner": "Cerebras Systems (Sunnyvale; NASDAQ: CBRS)",
           "tags": [
@@ -1044,6 +1065,28 @@
       "id": "multi-agent",
       "name": "Multi-agent orchestration",
       "projects": [
+        {
+          "name": "AgentScope Durable (Super Agent)",
+          "owner": "Alibaba / agentscope-ai",
+          "tags": [
+            "New Dec 7, 2026",
+            "Always-on",
+            "Router/Worker"
+          ],
+          "summary": "Durable runtime for Super-agent systems in AgentScope Java: Router with async Workers (start_job returns a Job ID), Session/Thread/Turn/Job state, checkpoint recovery across restarts, durable wait-records for CI callbacks, and Brain/Hands separation (model replicas vs sandboxes). A production take on the DeepSeek Super-agent pattern.",
+          "license": "Apache-2.0",
+          "stars": "6.6k (Dec 7, 2026)",
+          "links": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/agentscope-ai/agentscope-java"
+            },
+            {
+              "label": "Write-up",
+              "url": "https://www.besthub.dev/articles/agentscope-durable-bringing-super-agent-architecture-to-enterprise-distributed-systems-ec07d92bfedd"
+            }
+          ]
+        },
         {
           "name": "Ramp Glass: Table Stakes for Proactive Agents",
           "owner": "Ramp",
