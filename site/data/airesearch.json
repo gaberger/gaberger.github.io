@@ -121,7 +121,7 @@
       "Wafer-scale inference",
       "Watch"
      ],
-     "summary": "Wafer Scale Engine chips and the Cerebras Inference Cloud, the speed leader for token output. IPO'd May 15, 2026 at $185 (raised ~$6.2B); trading near $109, about $26B, by mid-Nov. Q3 2026: record $210.8M GAAP revenue (core $230.9M), cloud revenue up 265%, 700 MW of capacity under contract, Q4 guide ~$320M. Hyperscaler wins: Microsoft (signed Oct 2026, revenue from Q1 2027) and Oracle Cloud; OpenAI capacity deal. Nov 17, 2026: disaggregated inference in production, with GPUs doing prefill and Cerebras doing decode for 5x more tokens per megawatt. Dec 1, 2026: multiyear NVIDIA collaboration for agentic inference: GB300 NVL72 racks do prompt processing, CS-3 does token generation, coordinated by NVIDIA Dynamo; in Cerebras Cloud this year, 2027 roadmap adds Vera Rubin NVL72 with CS-4 and CS-5. Stock up ~17% premarket (~$116). Dec 7, 2026: first Brazil data center, 32.5 MW at Scala's Tamboré Campus near São Paulo (no terms or date disclosed).",
+     "summary": "Wafer Scale Engine chips and the Cerebras Inference Cloud, the speed leader for token output. IPO'd May 15, 2026 at $185 (raised ~$6.2B); trading near $109, about $26B, by mid-Nov. Q3 2026: record $210.8M GAAP revenue (core $230.9M), cloud revenue up 265%, 700 MW of capacity under contract, Q4 guide ~$320M. Hyperscaler wins: Microsoft (signed Oct 2026, revenue from Q1 2027) and Oracle Cloud; OpenAI capacity deal. Nov 17, 2026: disaggregated inference in production, with GPUs doing prefill and Cerebras doing decode for 5x more tokens per megawatt. Dec 1, 2026: multiyear NVIDIA collaboration for agentic inference: GB300 NVL72 racks do prompt processing, CS-3 does token generation, coordinated by NVIDIA Dynamo; in Cerebras Cloud this year, 2027 roadmap adds Vera Rubin NVL72 with CS-4 and CS-5. Stock up ~17% premarket (~$116). Dec 7, 2026: first Brazil data center, 32.5 MW at Scala's Tamboré Campus near São Paulo (no terms or date disclosed). Dec 11, 2026: Thinking Machines' Inkling 2 Small (594B, 17B active, open weights) in limited preview at up to 2,000 tok/s.",
      "license": "Proprietary",
      "stars": "Public: CBRS, ~$116 premarket (Dec 1, 2026)",
      "links": [
@@ -1520,6 +1520,27 @@
    "id": "coding",
    "name": "Coding agents",
    "projects": [
+    {
+     "name": "MiniMax Code",
+     "owner": "MiniMax-AI",
+     "tags": [
+      "New Dec 12, 2026",
+      "Priority watch"
+     ],
+     "summary": "Open-source agentic coding harness (mcode): TUI, headless CLI, TS/Python SDKs, ACP server. Bunny (preview) is a persistent 'AI chief' coordinator on a SQLite ledger with parallel Spaces, delegating to cheaper workers (~90/10 token split). Report: 57% fewer tokens than Claude Code on the same model, vendor-reported.",
+     "license": "MIT (first-party)",
+     "stars": "3.5k (Dec 12, 2026)",
+     "links": [
+      {
+       "label": "GitHub",
+       "url": "https://github.com/MiniMax-AI/minimax-code"
+      },
+      {
+       "label": "Paper",
+       "url": "https://arxiv.org/abs/2612.13801"
+      }
+     ]
+    },
     {
      "name": "prime-agent",
      "owner": "Prime Intellect",
