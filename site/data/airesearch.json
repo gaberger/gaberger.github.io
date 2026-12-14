@@ -1040,12 +1040,16 @@
           "name": "DeepSeek",
           "owner": "DeepSeek",
           "tags": [
-            "New Oct 31, 2026"
+            "New Dec 14, 2026"
           ],
-          "summary": "Frontier MoE models with open weights. Latest Flash is about 763B params with 1M context and native vision; V4-Pro-0813 is the flagship.",
+          "summary": "V4.1-Flash-1214 (weights Dec 14, 2026; MIT): same ~763B MoE, 1M ctx, native vision, FP8. Terminal Bench 4.1 61.1, OSWorld V2.1 83.3, SWE-sweep 13.1; parallel tool calls, better computer use. Too large for QuietBox 2 or a 192GB Halo box. Prior: V4.1-Flash-1017.",
           "license": "MIT",
           "stars": "DeepSeek-V4.1-Flash-1017 Oct 17, 2026",
           "links": [
+            {
+              "label": "Hugging Face",
+              "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+            },
             {
               "label": "Hugging Face",
               "url": "https://huggingface.co/deepseek-ai"
@@ -1119,6 +1123,26 @@
       "id": "multi-agent",
       "name": "Multi-agent orchestration",
       "projects": [
+        {
+          "name": "Omega 1.0 (Future AGI)",
+          "owner": "Future AGI",
+          "tags": [
+            "New Dec 14, 2026"
+          ],
+          "summary": "Modular TypeScript + Python runtime for long-running, proactive agent teams: crash-resumable runs, event/webhook/Slack triggers, schedules, approval gates, multi-node leases, self-improving RSI loop. 33 packages; 1.0.1 on npm, PyPI, Homebrew, GHCR. Young repo, vendor-backed.",
+          "license": "Apache-2.0",
+          "stars": "206 stars (Dec 14, 2026)",
+          "links": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/future-agi/omega"
+            },
+            {
+              "label": "Announcement",
+              "url": "https://futureagi.com/blog/introducing-omega-1-0-open-source-agent-harness/"
+            }
+          ]
+        },
         {
           "name": "Collie",
           "owner": "lihuanyu0w0",
