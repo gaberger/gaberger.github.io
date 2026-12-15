@@ -1124,6 +1124,28 @@
       "name": "Multi-agent orchestration",
       "projects": [
         {
+          "name": "OpenViking SuperAgent",
+          "owner": "volcengine (ByteDance)",
+          "tags": [
+            "New Dec 15, 2026",
+            "Priority watch",
+            "AGPL-3.0"
+          ],
+          "summary": "Always-on Router + isolated Workers inside OpenViking (v0.5.8 preview): SQLite 8-state task machine, 3+1 worker slots, quota handover between CLIs, Workers have no outbound tools (Router is the single egress), mid-flight follow-up hooks, waiting tasks use zero slots.",
+          "license": "AGPL-3.0 (SDK/CLI/plugins Apache-2.0)",
+          "stars": "43.7k (parent repo, Dec 15, 2026)",
+          "links": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/volcengine/OpenViking"
+            },
+            {
+              "label": "Docs",
+              "url": "https://docs.openviking.ai/en/superagent/11-router-and-workers"
+            }
+          ]
+        },
+        {
           "name": "Omega 1.0 (Future AGI)",
           "owner": "Future AGI",
           "tags": [
