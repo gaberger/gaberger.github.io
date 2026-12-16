@@ -1124,6 +1124,32 @@
       "name": "Multi-agent orchestration",
       "projects": [
         {
+          "name": "Agensh 1.5",
+          "owner": "Microsoft Research Asia",
+          "tags": [
+            "New Dec 16, 2026",
+            "Priority watch",
+            "MIT"
+          ],
+          "summary": "Decentralized multi-agent harness that scales to 1,024 agents with no central orchestrator: workers claim sub-tasks, share findings, verify and merge asynchronously over Gitea (workspace) and Mattermost (messaging), on Copilot, Codex, Claude Code or Pi backends. Pandoc pass rate 33.9% (1 agent) to 55.1% (1,024). v1.5 (Dec 15) shows a better cost and time Pareto frontier with 16 agents. Per-worker mini-router sidecar. Contrast with Router/Worker designs: peers, not a router.",
+          "license": "MIT",
+          "stars": "1.0k (Dec 16, 2026)",
+          "links": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/microsoft/Agensh"
+            },
+            {
+              "label": "Paper",
+              "url": "https://arxiv.org/abs/2609.26781"
+            },
+            {
+              "label": "Blog",
+              "url": "https://aka.ms/Agensh-v1-5"
+            }
+          ]
+        },
+        {
           "name": "OpenViking SuperAgent",
           "owner": "volcengine (ByteDance)",
           "tags": [
@@ -1625,6 +1651,32 @@
       "id": "coding",
       "name": "Coding agents",
       "projects": [
+        {
+          "name": "Nanocode 1.0",
+          "owner": "Paradigm (nanocodexyz)",
+          "tags": [
+            "New Dec 16, 2026",
+            "Priority watch",
+            "Apache-2.0"
+          ],
+          "summary": "Durable agent harness for cloud coding agents (Rust, compiles to TS/WASM). Session = one append-only log (GateLog on SQLite, Postgres or Durable Objects) so any stateless worker resumes in milliseconds; lazy WASM sandboxes; Hands protocol (laptops and GPU boxes dial out to a cloud brain, no open ports); Code Mode; runs Codex, Claude, Antigravity, Pi backends. Matches each lab's harness on Terminal Bench 4.1.",
+          "license": "Apache-2.0",
+          "stars": "1.2k (Dec 16, 2026)",
+          "links": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/nanocodexyz/nanocode"
+            },
+            {
+              "label": "Announcement",
+              "url": "https://www.paradigm.xyz/writing/nanocode"
+            },
+            {
+              "label": "Docs",
+              "url": "https://nanocode.xyz/docs/introduction/getting-started"
+            }
+          ]
+        },
         {
           "name": "MiniMax Code",
           "owner": "MiniMax-AI",
@@ -2361,6 +2413,27 @@
       "name": "Agent sandboxes",
       "tab": "Sandboxes",
       "projects": [
+        {
+          "name": "Agent Substrate Adds Token Exchange: How to Do On Behalf Of",
+          "owner": "Christian Posta, kagent.dev",
+          "tags": [
+            "Article",
+            "New Dec 16, 2026"
+          ],
+          "summary": "Agent Substrate v1.1.0 adds RFC 8693 token exchange on egress, so credentials stay out of the sandbox. Substrate's exchange covers the actor; kagent adds the user for delegated on-behalf-of tokens. Boundary and access axis: user token never enters the sandbox.",
+          "license": "Blog post",
+          "stars": "n/a",
+          "links": [
+            {
+              "label": "Article",
+              "url": "https://kagent.dev/blog/agent-substrate-token-exchange-on-behalf-of"
+            },
+            {
+              "label": "Reference repo",
+              "url": "https://github.com/christian-posta/kagent-substrate-obo"
+            }
+          ]
+        },
         {
           "name": "kagent 1.0",
           "owner": "Solo.io / CNCF",
