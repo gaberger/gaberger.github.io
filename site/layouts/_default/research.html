@@ -50,7 +50,7 @@
     {{ range .projects }}
     <tr class="research-row" id="p-{{ urlize .name }}">
       <th scope="row">{{ $first := index .links 0 }}<a class="research-name" href="{{ $first.url }}" rel="noopener">{{ .name }}</a>{{ with .owner }}<span class="research-owner">{{ . }}</span>{{ end }}{{ with .tags }}<span class="research-tags">{{ range . }}<span class="research-tag">{{ . }}</span>{{ end }}</span>{{ end }}</th>
-      <td class="research-sum">{{ .summary }}</td>
+      <td class="research-sum">{{ .summary }}{{ with .details }}<details class="research-details"><summary>{{ len . }} more on this project</summary>{{ range . }}<div class="rd-item"><div class="rd-title">{{ .title }}{{ with .subtitle }} <span class="research-owner">{{ . }}</span>{{ end }}</div>{{ with .tags }}<span class="research-tags">{{ range . }}<span class="research-tag">{{ . }}</span>{{ end }}</span>{{ end }}<p>{{ .text }}</p>{{ with .links }}<span class="research-links">{{ range . }}<a href="{{ .url }}" rel="noopener">{{ .label }}</a>{{ end }}</span>{{ end }}</div>{{ end }}</details>{{ end }}</td>
       <td class="research-mono">{{ .license }}</td>
       <td class="research-mono">{{ .stars }}</td>
       <td class="research-links">{{ range .links }}<a href="{{ .url }}" rel="noopener">{{ .label }}</a>{{ end }}</td>
@@ -108,6 +108,12 @@
   .research-links a:hover { border-color: var(--accent); background: var(--accent-soft); text-decoration: none; }
   .research-links a:first-child { border-color: var(--accent); }
   .research-empty { color: var(--muted); margin-top: 24px; }
+  .research-details { margin-top: 10px; }
+  .research-details > summary { cursor: pointer; font: 600 12px/1.6 var(--mono); color: var(--accent-ink); }
+  .rd-item { border-top: 1px solid var(--rule); padding: 10px 0 2px; margin-top: 8px; }
+  .rd-title { font-weight: 600; color: var(--ink); }
+  .rd-item p { margin: 6px 0; }
+  .rd-item .research-links { display: block; width: auto; }
   .research-row[hidden], .research-group[hidden] { display: none; }
 </style>
 <script>
