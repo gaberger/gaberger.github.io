@@ -1886,6 +1886,53 @@
       "tab": "Coding"
     },
     {
+      "id": "languages",
+      "name": "Verified languages for AI-written code",
+      "tab": "Languages",
+      "projects": [
+        {
+          "name": "Rattle",
+          "owner": "anthropics",
+          "tags": [
+            "New Dec 18, 2026",
+            "Research preview",
+            "Formal verification"
+          ],
+          "summary": "Anthropic's Rust-like, dependently typed language for end-to-end verified programs, down to the x86 bytes. Contracts and proofs are written in AnTT (a cubical type theory proof assistant); verified self-hosted O3 backend aims to match LLVM; goal of 10x faster debug builds than Rust. Demos: verified zlib ~1.5x libdeflate, verified compiler, ray tracer, nearly all of Mathlib in AnTT, and a formal x86/Linux model that boots Linux. Ships two Agent Skills so models can write the proofs. Not maintained, not security audited, x86-64 Linux only.",
+          "license": "Apache-2.0",
+          "stars": "897 (Dec 18, 2026)",
+          "links": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/anthropics/rattle"
+            }
+          ]
+        },
+        {
+          "name": "Alien",
+          "owner": "alienlang",
+          "tags": [
+            "New Dec 18, 2026",
+            "Agent-native",
+            "Lean 4"
+          ],
+          "summary": "Agent Language: Immutable, Effect-safe, Native. A pure, zero-libc S-expression language built for AI agents to write, with Lean 4 contracts extracted by the compiler, 10 targets (x86-64, AArch64, wasm32), green actors, and code rendered in 9 familiar syntaxes for human review. Claims ~62 ms compiles, 1.4-1.7x fewer LLM tokens than Go/Rust/C, and a full stack (web, DB, data warehouse, ML, OS, browser) written in it. Benchmarks are self-reported. Built by Yariv Sadan (@yarivs).",
+          "license": "MIT",
+          "stars": "237 (Dec 18, 2026)",
+          "links": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/alienlang/alien"
+            },
+            {
+              "label": "Site",
+              "url": "https://alienlang.github.io/alien/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "memory",
       "name": "Memory and reasoning",
       "projects": [
