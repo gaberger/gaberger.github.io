@@ -5,6 +5,50 @@
       "name": "Local inference and edge serving",
       "projects": [
         {
+          "name": "DwarfStar (ds4)",
+          "owner": "antirez (Salvatore Sanfilippo)",
+          "tags": [
+            "New Dec 19, 2026",
+            "Local inference",
+            "Strix Halo"
+          ],
+          "summary": "Small native C inference engine for a few excellent open models on consumer hardware, by the Redis creator. Optimized first for DeepSeek V4 Flash and V4.1 Flash, plus Mistral 5 Nano/Flash, GLM 5.2/5.3 (and Flash), Qwen3.8 Flash Next and Qwen4-35B-A3B. Backends: Metal, CUDA (DGX Spark is the main target; multi-GPU incl. Ada/L40S) and ROCm on Strix Halo, with a Gorgon Halo (Radeon 8065S) benchmark in the README. SSD streaming runs models larger than RAM on 128GB boxes, two-machine tensor parallel over RDMA, MTP speculative decoding, disk KV cache, native coding agent (ds4-agent) and an OpenAI-style server. Beta; built with heavy AI coding-agent assistance; uses its own GGUF files. Relevant to a 128GB/192GB Halo box; not a Tenstorrent path.",
+          "license": "MIT",
+          "stars": "24.8k stars, 2.4k forks (Dec 19, 2026)",
+          "links": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/antirez/ds4"
+            },
+            {
+              "label": "Strix Halo guide",
+              "url": "https://github.com/antirez/ds4/blob/main/docs/STRIX_HALO.md"
+            }
+          ]
+        },
+        {
+          "name": "DeepSeek 3FS vnext",
+          "owner": "DeepSeek",
+          "tags": [
+            "New Dec 19, 2026",
+            "Storage",
+            "KV cache"
+          ],
+          "summary": "DeepSeek's open-source Fire-Flyer File System moved its default branch to vnext (Dec 18, 2026) and published its first 15-page system paper. New: erasure coding and a dedicated inference-cache client that reads and writes KV blocks through the chunk API instead of files. Production numbers: over 100T tokens a day, about 1 EiB across 3FS clusters, ~100 PiB on 300 SSD servers for KV cache (6.3 TiB/s average read, 10.8 TiB/s peak, 14.7 ms median read), cache hit rate 95.0% (V4 Flash) to 97.6% (V4 Pro); paper estimates 95% to 99% hit rate cuts input cost ~57%. A concrete storage-compute separation design for always-on agent and long-context serving.",
+          "license": "MIT",
+          "stars": "10.9k stars (Dec 19, 2026)",
+          "links": [
+            {
+              "label": "GitHub (vnext)",
+              "url": "https://github.com/deepseek-ai/3FS/tree/vnext"
+            },
+            {
+              "label": "Paper (PDF)",
+              "url": "https://github.com/deepseek-ai/3FS/blob/vnext/docs/3fs_paper.pdf"
+            }
+          ]
+        },
+        {
           "name": "SubQ Savant",
           "owner": "Subquadratic (San Francisco)",
           "tags": [
@@ -287,7 +331,7 @@
           "tags": [
             "We own a QuietBox 2"
           ],
-          "summary": "The open software stack for our Tenstorrent QuietBox 2. tt-metal (TT-NN ops + TT-Metalium kernels) is the core, tt-forge is the MLIR compiler for PyTorch/JAX, tt-inference-server serves models with vLLM, and tt-studio is a web GUI to deploy and chat with models. Latest tt-studio: v2.13.0 (Nov 2026), adding fine-tune job deletion, a guided fine-tune tour, ~6x faster Hugging Face Xet downloads and shared RAG collections. Latest tt-metal: v0.81.1 (Oct 23, 2026). Latest tt-inference-server: v0.27.0 (Dec 11, 2026), the first Agentic Models release: seven LLMs on QuietBox 2 (P300X2) from one image: Qwen3.6-27B, Qwen3.6-35B-A3B, Nemotron-3.5-Lightning-30B-A3B, K2-Horizon-MoVA-36B-A4B, Ornith-1.5-9B, Ornith-1.5-35B-A3B (experimental) and gemma-4-12B-it, validated on GPQA Diamond and Terminal-Bench 2.1. Earlier v0.26.0 (Oct 30, 2026) added K2-Horizon-7B, Muse-Glimmer-30B, Kolibri-1-BF16, gemma-4-26B-A4B-it and granite-4.2-30b.",
+          "summary": "The open software stack for our Tenstorrent QuietBox 2. tt-metal (TT-NN ops + TT-Metalium kernels) is the core, tt-forge is the MLIR compiler for PyTorch/JAX, tt-inference-server serves models with vLLM, and tt-studio is a web GUI to deploy and chat with models. Latest tt-studio: v2.13.2 (Dec 14, 2026); v2.13.0 (Nov 2026), adding fine-tune job deletion, a guided fine-tune tour, ~6x faster Hugging Face Xet downloads and shared RAG collections. Latest tt-metal: v0.81.1 (Oct 23, 2026). Latest tt-inference-server: v0.28.0 (Dec 18, 2026), adding Nanbeige4.3-33B (Apache-2.0, agentic coding, bilingual) on QuietBox 2 from the agentic-models image. Before it, v0.27.0 (Dec 11, 2026) was the first Agentic Models release: seven LLMs on QuietBox 2 (P300X2) from one image: Qwen3.6-27B, Qwen3.6-35B-A3B, Nemotron-3.5-Lightning-30B-A3B, K2-Horizon-MoVA-36B-A4B, Ornith-1.5-9B, Ornith-1.5-35B-A3B (experimental) and gemma-4-12B-it, validated on GPQA Diamond and Terminal-Bench 2.1. Earlier v0.26.0 (Oct 30, 2026) added K2-Horizon-7B, Muse-Glimmer-30B, Kolibri-1-BF16, gemma-4-26B-A4B-it and granite-4.2-30b.",
           "license": "Apache-2.0",
           "stars": "1.7k tt-metal, Oct 31, 2026",
           "links": [
@@ -1126,6 +1170,32 @@
       "name": "Multi-agent orchestration",
       "projects": [
         {
+          "name": "Cayu",
+          "owner": "cayu-dev",
+          "tags": [
+            "New Dec 19, 2026",
+            "Durable runtime",
+            "Priority watch"
+          ],
+          "summary": "Python framework for domain-specific long-running agents with a durable runtime: sessions survive crashes and redeploys (SQLite/Postgres), approval before side effects, spend caps checked before every model call, timers and task workers so agents wake on schedules or events, durable sub-agents and forks, evals, and a dashboard. Tools declare effects; an unconfirmed external action is marked outcome-unknown, never replayed. Can run Claude Code or Codex as a step. Optional invite-only Cayu Cloud. Python only; native tools are trusted code.",
+          "license": "Apache-2.0",
+          "stars": "964 stars (Dec 19, 2026)",
+          "links": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/cayu-dev/cayu"
+            },
+            {
+              "label": "Docs",
+              "url": "https://cayu.ai/docs"
+            },
+            {
+              "label": "Write-up",
+              "url": "https://cayu.ai/insights/python-framework-harness-long-running-agents"
+            }
+          ]
+        },
+        {
           "name": "LoopX",
           "owner": "loopx-project",
           "tags": [
@@ -1882,11 +1952,32 @@
           ],
           "summary": "Anthropic's Rust-like, dependently typed language for end-to-end verified programs, down to the x86 bytes. Contracts and proofs are written in AnTT (a cubical type theory proof assistant); verified self-hosted O3 backend aims to match LLVM; goal of 10x faster debug builds than Rust. Demos: verified zlib ~1.5x libdeflate, verified compiler, ray tracer, nearly all of Mathlib in AnTT, and a formal x86/Linux model that boots Linux. Ships two Agent Skills so models can write the proofs. Not maintained, not security audited, x86-64 Linux only.",
           "license": "Apache-2.0",
-          "stars": "897 (Dec 18, 2026)",
+          "stars": "16.2k (Dec 19, 2026; 897 on Dec 18)",
           "links": [
             {
               "label": "GitHub",
               "url": "https://github.com/anthropics/rattle"
+            }
+          ],
+          "details": [
+            {
+              "title": "Traction and first bug reports",
+              "subtitle": "Dec 19, 2026",
+              "tags": [
+                "HN 700+ points",
+                "Verified parser"
+              ],
+              "text": "Stars jumped from 897 to 16.2k in a day and it hit the Hacker News front page. A write-up by Modestas Valauskas found three syntax bugs in the verified parser: a #[allow(..)] hint before a char/string literal in a match arm is rejected, a trait bound named spec before { is rejected, and a for \"target\" clause after impl bounds is rejected. The proofs hold; the specification (grammar) just says something slightly different from what its authors likely meant, a useful reminder that verification proves agreement with the spec, not intent.",
+              "links": [
+                {
+                  "label": "Write-up",
+                  "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/"
+                },
+                {
+                  "label": "HN thread",
+                  "url": "https://news.ycombinator.com/item?id=50953345"
+                }
+              ]
             }
           ]
         },
