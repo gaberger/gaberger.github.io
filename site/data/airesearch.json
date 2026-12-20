@@ -5,6 +5,28 @@
       "name": "Local inference and edge serving",
       "projects": [
         {
+          "name": "ESPA",
+          "owner": "Peking University (DAGroup-PKU, Daquan Zhou)",
+          "tags": [
+            "New Dec 20, 2026",
+            "Local inference",
+            "Personal agent"
+          ],
+          "summary": "On-device personal assistant that runs trillion-parameter MoE models on consumer hardware by spreading weights across the whole memory hierarchy: LUMI hierarchical expert caching (bit-exact inference for models larger than device memory), Log-Structured Context for incremental KV cache reuse, and FusedSearch to fold multi-round retrieval into one bounded step; sensitive data access is sandboxed and user-authorized. Reports a 1.6T model on a laptop with a 24 GB GPU and a 748B model on a 12 GB phone, up to 15x faster decoding than oMLX, follow-up TTFT from 3 s to under 0.1 s. Paper Dec 17, 2026 (cs.AI); code is early.",
+          "license": "MIT",
+          "stars": "28 stars (Dec 20, 2026)",
+          "links": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/DAGroup-PKU/ESPA"
+            },
+            {
+              "label": "Paper",
+              "url": "https://arxiv.org/abs/2612.29160"
+            }
+          ]
+        },
+        {
           "name": "DwarfStar (ds4)",
           "owner": "antirez (Salvatore Sanfilippo)",
           "tags": [
@@ -1816,6 +1838,32 @@
       "name": "Coding agents",
       "projects": [
         {
+          "name": "nanolize",
+          "owner": "NVIDIA (NVlabs, Song Han)",
+          "tags": [
+            "New Dec 20, 2026",
+            "Coding agents",
+            "Token reduction"
+          ],
+          "summary": "Two tools to cut the tokens coding agents spend reading bloated code. nano-skill is an always-on skill that keeps agent-written code lean from the first pass. nanolize has an agent rewrite an existing repo from a behavioral spec into a compact version, with tests and baseline outputs strengthened and frozen first as behavior checks. Reported: 45.3% fewer tokens across 9 full-repo Python benchmarks, 58.8% fewer source tokens across 14 multi-language repos, 1,318 of 1,318 behavior checks passing. Plugins for Claude Code, Codex, Gemini/Antigravity, Pi, plus an MCP server. Paper Dec 7, 2026 (cs.AI/cs.SE).",
+          "license": "Apache-2.0",
+          "stars": "1.5k stars, 92 forks (Dec 20, 2026)",
+          "links": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/NVlabs/nanolize"
+            },
+            {
+              "label": "Paper",
+              "url": "https://arxiv.org/abs/2612.10354"
+            },
+            {
+              "label": "Site",
+              "url": "https://nvlabs.github.io/nanolize/"
+            }
+          ]
+        },
+        {
           "name": "Harness²",
           "owner": "google-research",
           "tags": [
@@ -2321,6 +2369,46 @@
       "name": "Tools and observability",
       "projects": [
         {
+          "name": "TokenEconomizer",
+          "owner": "Microsoft Research + UC Berkeley (Jianfeng Gao, Ion Stoica)",
+          "tags": [
+            "New Dec 20, 2026",
+            "Harness efficiency",
+            "Token reduction"
+          ],
+          "summary": "External, black-box cost controller for coding agents (Claude Code, Codex, GitHub Copilot CLI, Pi) that learns from past sessions in the same repo: injects micro-skills (how this repo builds and tests), prunes tools never used there, and steps in when the agent loops on the same error. Authors report 18.4-30.9% lower mean cost on SWE-Bench task sequences across five agent-model pairs, cheaper in 30 of 30 cells, Pass@1 up in 4 of 5. No change to the agent itself. Paper Oct 15, 2026 (cs.CL), missed by the daily scan; now widely forked, including DeepSeek Harness ports.",
+          "license": "MIT",
+          "stars": "9.5k stars, 693 forks (Dec 20, 2026)",
+          "links": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/microsoft/TokenEconomizer"
+            },
+            {
+              "label": "Paper",
+              "url": "https://arxiv.org/abs/2610.22732"
+            }
+          ]
+        },
+        {
+          "name": "Mark Now, Sweep Later (LazySweep)",
+          "owner": "Peking University et al. (Bin Chong, Philip S. Yu)",
+          "tags": [
+            "New Dec 20, 2026",
+            "Harness efficiency",
+            "Prefix caching"
+          ],
+          "summary": "When should a harness stub out old tool results? Every context edit breaks the prefix cache and forces recompute, so eager masking can cost more than it saves. The paper treats it as a rent-or-buy problem, computes the optimal schedule in hindsight over 7,215 real sessions, and proposes LazySweep: sweep once the cache-read rent paid by dead tokens reaches the recompute price. Stays within 6.8% of optimal across seven price ratios; on SWE-bench Verified it solves as many issues as eager masking while eager masking pays 1.6-2.3x as much for input. Paper only (Dec 17, 2026, cs.CL/cs.AI/cs.LG), no code yet.",
+          "license": "arXiv non-exclusive license (paper only)",
+          "stars": "Paper, no repo (Dec 20, 2026)",
+          "links": [
+            {
+              "label": "Paper",
+              "url": "https://arxiv.org/abs/2612.28038"
+            }
+          ]
+        },
+        {
           "name": "Grafana O11y-1 Flash and Gavel-1",
           "owner": "Grafana Labs",
           "tags": [
@@ -2671,6 +2759,24 @@
       "name": "Agent sandboxes",
       "tab": "Sandboxes",
       "projects": [
+        {
+          "name": "Shale",
+          "owner": "Tsinghua University (Youyou Lu, Jiwu Shu)",
+          "tags": [
+            "New Dec 20, 2026",
+            "Agent sandboxes",
+            "MicroVM"
+          ],
+          "summary": "Virtualization architecture for forkable microVM agent sandboxes (Linux/KVM + Firecracker) that shares layered root filesystems across forks the way microVMs already share guest memory: maps multi-layer images straight into guest-physical space, adds file-backed DAX copy-on-write so modified pages land in sparse files instead of unreclaimable RAM, and seals a fork's changes as reusable read-only layers. Up to 15.4x faster burst forking and 3.1-3.4x more concurrent sandboxes per host vs layered block, NBD, reflink and thin-provisioning baselines. No guest kernel changes. Paper only (Dec 13, 2026, cs.OS).",
+          "license": "CC BY 4.0 (paper only)",
+          "stars": "Paper, no repo (Dec 20, 2026)",
+          "links": [
+            {
+              "label": "Paper",
+              "url": "https://arxiv.org/abs/2612.20824"
+            }
+          ]
+        },
         {
           "name": "Agent Substrate Adds Token Exchange: How to Do On Behalf Of",
           "owner": "Christian Posta, kagent.dev",
