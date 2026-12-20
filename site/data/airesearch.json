@@ -819,6 +819,32 @@
       "name": "LLM training",
       "projects": [
         {
+          "name": "iWSP: interpretable weight-space programming",
+          "owner": "Microsoft Research + JHU, Columbia, NYU (csinva)",
+          "tags": [
+            "New Dec 20, 2026",
+            "No backprop",
+            "Interpretability"
+          ],
+          "summary": "A coding agent (Claude Code) writes a model's weights and features directly as readable code, with no gradient training, then tests and revises over 30 to 50 rounds and keeps the best version. It hand-builds compact transformers for arithmetic and sentiment, and brain encoding models for vision, language fMRI and auditory ECoG that beat interpretable visual-cortex baselines. The learned artifact is code a scientist can read, not opaque weights.",
+          "license": "MIT",
+          "stars": "177",
+          "links": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/csinva/weight-space-programming-autoresearch"
+            },
+            {
+              "label": "Paper",
+              "url": "https://arxiv.org/abs/2611.18114"
+            },
+            {
+              "label": "Paper (HTML)",
+              "url": "https://arxiv.org/html/2611.18114v1"
+            }
+          ]
+        },
+        {
           "name": "Weight-Space Programming",
           "owner": "MIT CSAIL (Takehi, Teoh, Zhang, Khattab)",
           "tags": [
