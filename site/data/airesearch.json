@@ -985,6 +985,32 @@
       "name": "Open-weight models",
       "projects": [
         {
+          "name": "INTELLECT-4",
+          "owner": "PrimeIntellect",
+          "tags": [
+            "New Dec 20, 2026",
+            "MoE",
+            "RLM"
+          ],
+          "summary": "284B total / 13B active MoE, 1M context, MXFP8, post-trained from DeepSeek-V4-Flash-Base with async RL (prime-rl) as a native recursive language model: writes Python in a persistent kernel, compacts its own context, delegates to sub-agents. Co-trained for the Prime Agent harness. Needs custom renderer and vLLM nightly (intellect4 parser). Too large for QuietBox 2 or a single 192GB Halo at useful precision (inferred).",
+          "license": "MIT",
+          "stars": "284B / 13B active, 1M ctx (Dec 18, 2026)",
+          "links": [
+            {
+              "label": "Hugging Face",
+              "url": "https://huggingface.co/PrimeIntellect/INTELLECT-4"
+            },
+            {
+              "label": "Blog",
+              "url": "https://www.primeintellect.ai/blog/intellect-4"
+            },
+            {
+              "label": "Paper",
+              "url": "https://www.primeintellect.ai/papers/intellect-4.pdf"
+            }
+          ]
+        },
+        {
           "name": "Mistral 5 Flash and Nano (NemoChonks, preview)",
           "owner": "Mistral AI + NVIDIA",
           "tags": [
@@ -1169,6 +1195,29 @@
       "id": "multi-agent",
       "name": "Multi-agent orchestration",
       "projects": [
+        {
+          "name": "jcode",
+          "owner": "1jehuang",
+          "tags": [
+            "New Dec 20, 2026",
+            "Priority watch",
+            "Swarm",
+            "Rust"
+          ],
+          "summary": "Rust coding-agent harness (YC S26) built to run dozens of agents in parallel cheaply: about 3.3 MB RAM per extra session vs 169 MB for Claude Code, 19 ms to first input. A server coordinates agents in the same repo: it notifies agent B when agent A edits a file B has read, supports DMs and broadcast between agents, and agents can spawn their own swarm (coordinator plus workers). Self-dev mode lets it rebuild and reload its own binary. Telemetry exists (see TELEMETRY.md).",
+          "license": "MIT",
+          "stars": "22.9k stars (Dec 20, 2026)",
+          "links": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/1jehuang/jcode"
+            },
+            {
+              "label": "Site",
+              "url": "https://jcode.sh"
+            }
+          ]
+        },
         {
           "name": "Cayu",
           "owner": "cayu-dev",
@@ -1766,6 +1815,32 @@
       "id": "coding",
       "name": "Coding agents",
       "projects": [
+        {
+          "name": "Harness²",
+          "owner": "google-research",
+          "tags": [
+            "New Dec 20, 2026",
+            "Harness optimization",
+            "Paper"
+          ],
+          "summary": "Recursive agent harnessing with fixed model weights. Task level: Propose-Probe-Compose refines the execution harness (system prompt, guardrails, memory, tool guidance, subagents, skills, scripts, plugins) from behavioral contrasts, without ground truth. Harnessing level: a persistent improvement harness keeps adopted harnesses and lessons. Up to +11.5 points on WorkBuddy-Bench, +4.5 JobBench, +11.8 pp LAB with GLM-5 and Gemini 3.5 Flash; OpenCode and Codex executors. Not an official Google product; executor network access is unrestricted.",
+          "license": "Apache-2.0",
+          "stars": "30.6k stars (Dec 20, 2026)",
+          "links": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/google-research/harness2"
+            },
+            {
+              "label": "Site",
+              "url": "https://harness2.github.io"
+            },
+            {
+              "label": "Paper",
+              "url": "https://arxiv.org/abs/2610.14224"
+            }
+          ]
+        },
         {
           "name": "Nanocode 1.0",
           "owner": "Paradigm (nanocodexyz)",
