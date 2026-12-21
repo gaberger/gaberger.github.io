@@ -1244,6 +1244,32 @@
       "name": "Multi-agent orchestration",
       "projects": [
         {
+          "name": "Agent Host Protocol (AHP)",
+          "owner": "GitHub / Microsoft",
+          "tags": [
+            "New Dec 21, 2026",
+            "Priority watch",
+            "Agent sessions"
+          ],
+          "summary": "Open protocol that decouples an agent session from any one client so it continues across VS Code, the Copilot app, mobile and cloud. URI-identified channels (root, session, chat required; terminals, MCP, OpenTelemetry optional), reducer-based state, the host is authoritative and clients replay queued actions after a disconnect. Two independent hosts (TypeScript for VS Code, Rust for cloud); client libraries in Rust, TypeScript, Kotlin, Swift, .NET and Go. Fits the always-on pattern: session store outside the client, approve a tool call from a phone.",
+          "license": "MIT",
+          "stars": "529 (Dec 21, 2026)",
+          "links": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/microsoft/agent-host-protocol"
+            },
+            {
+              "label": "Docs",
+              "url": "https://microsoft.github.io/agent-host-protocol/"
+            },
+            {
+              "label": "Announcement",
+              "url": "https://www.infoq.com/news/2026/12/github-agent-host-protocol/"
+            }
+          ]
+        },
+        {
           "name": "Actor Federation Protocol (AFP)",
           "owner": "GearFlowDev",
           "tags": [
@@ -2119,7 +2145,7 @@
           ],
           "summary": "Anthropic's Rust-like, dependently typed language for end-to-end verified programs, down to the x86 bytes. Contracts and proofs are written in AnTT (a cubical type theory proof assistant); verified self-hosted O3 backend aims to match LLVM; goal of 10x faster debug builds than Rust. Demos: verified zlib ~1.5x libdeflate, verified compiler, ray tracer, nearly all of Mathlib in AnTT, and a formal x86/Linux model that boots Linux. Ships two Agent Skills so models can write the proofs. Not maintained, not security audited, x86-64 Linux only.",
           "license": "Apache-2.0",
-          "stars": "16.2k (Dec 19, 2026; 897 on Dec 18)",
+          "stars": "28.1k (Dec 21, 2026)",
           "links": [
             {
               "label": "GitHub",
@@ -2158,7 +2184,7 @@
           ],
           "summary": "Agent Language: Immutable, Effect-safe, Native. A pure, zero-libc S-expression language built for AI agents to write, with Lean 4 contracts extracted by the compiler, 10 targets (x86-64, AArch64, wasm32), green actors, and code rendered in 9 familiar syntaxes for human review. Claims ~62 ms compiles, 1.4-1.7x fewer LLM tokens than Go/Rust/C, and a full stack (web, DB, data warehouse, ML, OS, browser) written in it. Benchmarks are self-reported. Built by Yariv Sadan (@yarivs).",
           "license": "MIT",
-          "stars": "237 (Dec 18, 2026)",
+          "stars": "250 (Dec 21, 2026)",
           "links": [
             {
               "label": "GitHub",
@@ -2803,6 +2829,32 @@
       "name": "Agent sandboxes",
       "tab": "Sandboxes",
       "projects": [
+        {
+          "name": "NOCA (NVIDIA Open Computer Agent)",
+          "owner": "NVIDIA",
+          "tags": [
+            "New Dec 21, 2026",
+            "Agent sandboxes",
+            "Computer use"
+          ],
+          "summary": "Computer-use agent and Go CLI for desktop, browser and terminal tasks on isolated target machines. Three-part trust boundary: the operator host keeps model credentials and routes requests, the Python (Pydantic AI) planner/executor/assessor agent runs inside an NVIDIA OpenShell sandbox, and a separate target VM (Multipass or SSH) exposes computer, browser and terminal controllers over authenticated HTTPS. Per-tool approvals, audit traces, Cosign-signed agent image, MCP support, OSWorld 2.1 reference runs; paper arXiv 2612.29645. Research toolkit; no weights bundled.",
+          "license": "Apache-2.0",
+          "stars": "4.9k (Dec 21, 2026)",
+          "links": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/NVIDIA/NOCA"
+            },
+            {
+              "label": "Docs",
+              "url": "https://docs.nvidia.com/noca/docs/overview"
+            },
+            {
+              "label": "Paper",
+              "url": "https://arxiv.org/abs/2612.29645"
+            }
+          ]
+        },
         {
           "name": "Shale",
           "owner": "Tsinghua University (Youyou Lu, Jiwu Shu)",
