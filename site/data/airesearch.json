@@ -1244,6 +1244,24 @@
       "name": "Multi-agent orchestration",
       "projects": [
         {
+          "name": "Actor Federation Protocol (AFP)",
+          "owner": "GearFlowDev",
+          "tags": [
+            "New Dec 18, 2026",
+            "Draft spec",
+            "Elixir/OTP"
+          ],
+          "summary": "A v1 candidate spec for federating autonomous agent nodes. Each node is an isolated actor that talks only through signed inbox messages, with receipts after durable storage, retries and duplicate handling. Works with classic OTP actors or Orleans-style virtual actors. Elixir and Python reference clusters are loopback-only, can't interoperate, and skip the authority and replay contracts.",
+          "license": "None",
+          "stars": "1",
+          "links": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/GearFlowDev/desk-actor-protocol"
+            }
+          ]
+        },
+        {
           "name": "jcode",
           "owner": "1jehuang",
           "tags": [
