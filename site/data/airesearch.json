@@ -1188,11 +1188,11 @@
           "name": "Liquid AI LFM",
           "owner": "Liquid AI",
           "tags": [
-            "New Oct 31, 2026"
+            "New Dec 22, 2026"
           ],
-          "summary": "Hybrid, on-device foundation models. LFM3 is six ~2B models for text, vision, audio, omni and decisions on one backbone. Also LFM2.5-24B-A2B (Oct 13, 2026): a 24B MoE with 2B active for on-device agents.",
+          "summary": "Hybrid, on-device foundation models. LFM3 is six ~2B models for text, vision, audio, omni and decisions on one backbone. Also LFM2.5-24B-A2B (Oct 13, 2026): a 24B MoE with 2B active for on-device agents. Dec 21, 2026: LFM3-DFlash2 speculative-decoding drafters (338.8M, for LFM3-1.7B and LFM3-VL-2B; tree drafting sized per chip) reach 1,353 tok/s on an M5 Max (3.4x) and 178 tok/s on a Galaxy S26 Ultra (4.5x), plus an open Metal engine, lfm3-metal (LFM Open License).",
           "license": "LFM Open License v1.0 Caution Commercial use free only under $10M annual revenue",
-          "stars": "LFM3 Oct 27, 2026",
+          "stars": "LFM3 Oct 27, 2026; DFlash2 drafters Dec 21, 2026",
           "links": [
             {
               "label": "Hugging Face",
@@ -1205,6 +1205,14 @@
             {
               "label": "Docs",
               "url": "https://docs.liquid.ai/"
+            },
+            {
+              "label": "DFlash2 post",
+              "url": "https://www.liquid.ai/blog/lfm3-dflash2"
+            },
+            {
+              "label": "lfm3-metal",
+              "url": "https://github.com/Liquid4All/lfm3-metal"
             }
           ]
         },
