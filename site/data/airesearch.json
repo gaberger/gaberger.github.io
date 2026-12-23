@@ -2144,6 +2144,29 @@
       "tab": "Languages",
       "projects": [
         {
+          "name": "Blood",
+          "owner": "anomalyco",
+          "tags": [
+            "New Dec 23, 2026",
+            "Pre-alpha",
+            "Agent skill included",
+            "Refinement types"
+          ],
+          "summary": "Self-hosting systems language that compiles to native code and WebAssembly, with a skills/blood folder and AGENTS.md so coding agents can set it up and write it. Compile-time ownership checking (no GC, no lifetime parameters), effects listed in function signatures so tests swap services, property-based testing, model checking via a verify library, incremental checking (0.2 s on a one-line change in its own 3.6M lines), and first-party UI, SQL, HTTP and gRPC libraries. Early pre-alpha with known ownership-checker gaps and unaudited crypto; no formal proofs, so it sits at the checkable-by-machine end of the lane rather than Rattle's full verification.",
+          "license": "MIT",
+          "stars": "5.7k (Dec 23, 2026)",
+          "links": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/anomalyco/blood"
+            },
+            {
+              "label": "Site",
+              "url": "https://blood-lang.org"
+            }
+          ]
+        },
+        {
           "name": "Rattle",
           "owner": "anthropics",
           "tags": [
