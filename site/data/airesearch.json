@@ -5,6 +5,32 @@
       "name": "Local inference and edge serving",
       "projects": [
         {
+          "name": "Neutrino-2 (Fermion Research)",
+          "owner": "Fermion Research",
+          "tags": [
+            "New Dec 24, 2026",
+            "Local inference",
+            "Open weights"
+          ],
+          "summary": "26.4B looped reasoning model (built on Thinking Machines' Inkling-2-Mini) compressed 11x to 4.8 GB, claiming 98.8% of the official release's accuracy over nine benchmarks. Vendor-reported: 102 tok/s on a fanless 16 GB M5 MacBook Air, 2,073 tok/s on one H100, 131K context in 6.3 GB with Fermion-KV. Runtime ships as pip fermion-research for Apple silicon and NVIDIA CUDA only (no ROCm or Tenstorrent). Weights under the Fermion Community License 1.1 (free for research/personal and companies under $1M revenue and funding); the Collider agent CLI is Apache-2.0. HN 455 pts.",
+          "license": "Fermion Community License 1.1 (non-commercial above $1M; Collider Apache-2.0)",
+          "stars": "Collider 14 stars (Dec 24, 2026)",
+          "links": [
+            {
+              "label": "Announcement",
+              "url": "https://www.fermionresearch.com/research/neutrino-2/"
+            },
+            {
+              "label": "Weights",
+              "url": "https://huggingface.co/FermionResearch/Neutrino-2"
+            },
+            {
+              "label": "GitHub (Collider)",
+              "url": "https://github.com/fermionresearch/collider"
+            }
+          ]
+        },
+        {
           "name": "ESPA",
           "owner": "Peking University (DAGroup-PKU, Daquan Zhou)",
           "tags": [
