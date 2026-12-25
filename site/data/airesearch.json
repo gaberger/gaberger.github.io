@@ -1942,6 +1942,28 @@
       "name": "Coding agents",
       "projects": [
         {
+          "name": "Open Code Review",
+          "owner": "alibaba",
+          "tags": [
+            "New Dec 25, 2026",
+            "Code review",
+            "Sub-agents"
+          ],
+          "summary": "Alibaba's internal AI code-review CLI, open-sourced. Deterministic file selection and bundling with an isolated sub-agent per bundle, plus an LLM agent for dynamic context; native and delegation modes; plugins for Claude Code, Codex and Cursor.",
+          "license": "Apache-2.0",
+          "stars": "61.1k (Dec 25, 2026)",
+          "links": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/alibaba/open-code-review"
+            },
+            {
+              "label": "Site",
+              "url": "https://open-codereview.ai"
+            }
+          ]
+        },
+        {
           "name": "nanolize",
           "owner": "NVIDIA (NVlabs, Song Han)",
           "tags": [
