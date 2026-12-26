@@ -1059,6 +1059,24 @@
       "name": "Open-weight models",
       "projects": [
         {
+          "name": "Ling-3.3-flash",
+          "owner": "inclusionAI (Ant Group)",
+          "tags": [
+            "New Dec 26, 2026",
+            "MoE",
+            "Multimodal"
+          ],
+          "summary": "560B total / about 25B active native multimodal MoE (text, image, video), 1M context, MIT weights; reported +11 points to 41 on the Artificial Analysis Intelligence Index over the prior flash generation. Too large for QuietBox 2 or a 192GB Halo at useful precision (inferred; no Tenstorrent support seen).",
+          "license": "MIT",
+          "stars": "560B / 25B active, 1M ctx (Dec 26, 2026)",
+          "links": [
+            {
+              "label": "Hugging Face",
+              "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+            }
+          ]
+        },
+        {
           "name": "INTELLECT-4",
           "owner": "PrimeIntellect",
           "tags": [
@@ -1942,6 +1960,24 @@
       "name": "Coding agents",
       "projects": [
         {
+          "name": "Ling-Harness",
+          "owner": "inclusionAI (Ant Group)",
+          "tags": [
+            "New Dec 26, 2026",
+            "Terminal agent",
+            "Long-horizon"
+          ],
+          "summary": "Terminal coding agent for hours-long tasks, built on a fork of the pi agent loop: deterministic guards for degenerate output, anchored context compaction, tool timeouts, parallel sub-agents, opt-in review. Interactive, headless, RPC or SDK modes; prebuilt binaries, no telemetry. No built-in permission system, so run it in a container. Released Dec 25 alongside the Ling-3.3-flash model.",
+          "license": "MIT",
+          "stars": "70 (Dec 26, 2026)",
+          "links": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/inclusionAI/Ling-Harness"
+            }
+          ]
+        },
+        {
           "name": "Open Code Review",
           "owner": "alibaba",
           "tags": [
@@ -2191,6 +2227,29 @@
       "name": "Verified languages for AI-written code",
       "tab": "Languages",
       "projects": [
+        {
+          "name": "veriDSH / vHarness",
+          "owner": "SJTU IPADS + Huawei Fields Lab",
+          "tags": [
+            "New Dec 26, 2026",
+            "Verus",
+            "Agent harness",
+            "DeepSeek Harness"
+          ],
+          "summary": "vHarness is a formally verified microkernel for agent harnesses: a compact per-session Rust kernel (about 14,000 lines, verified with Verus in three proof layers) that governs async safety (Ctrl-C cancel, mid-run steering, overlapping tool I/O), while terminals, web UIs and plugins stay outside as host services. veriDSH applies it to DeepSeek Harness (veriPi to Pi). Reported: all 17,719 upstream tests pass, 63 of 63 async failure scenarios blocked, 440 of 846 historical bugs (52%) prevented structurally, about 1 ms per turn overhead. Priority-watch fit: a supervisor-style kernel for the DSH family, next to the Super-agent Watchdog idea.",
+          "license": "MIT",
+          "stars": "440 (Dec 26, 2026)",
+          "links": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/vharness/veriDSH"
+            },
+            {
+              "label": "Announcement",
+              "url": "https://pandaily.com/sjtu-ipads-vharness-formally-verified-agent-microkernel-veridsh-open-source"
+            }
+          ]
+        },
         {
           "name": "Blood",
           "owner": "anomalyco",
