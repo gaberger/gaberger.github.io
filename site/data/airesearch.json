@@ -867,6 +867,24 @@
       "name": "LLM training",
       "projects": [
         {
+          "name": "Agent Lightning",
+          "owner": "Microsoft",
+          "tags": [
+            "New Dec 27, 2026",
+            "Agent RL",
+            "Training"
+          ],
+          "summary": "Framework that trains any existing AI agent (LangChain, AutoGen, OpenAI Agents SDK or plain Python) with reinforcement learning, with almost no code changes, by decoupling the agent from the trainer. Relevant to harness work because it improves the model behind a harness without rewriting the harness.",
+          "license": "MIT",
+          "stars": "19.3k stars (Dec 27, 2026)",
+          "links": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/microsoft/agent-lightning"
+            }
+          ]
+        },
+        {
           "name": "iWSP: interpretable weight-space programming",
           "owner": "Microsoft Research + JHU, Columbia, NYU (csinva)",
           "tags": [
@@ -1080,6 +1098,28 @@
       "id": "open-weights",
       "name": "Open-weight models",
       "projects": [
+        {
+          "name": "Agent-Venus",
+          "owner": "Ant Group (inclusionAI Venus Team)",
+          "tags": [
+            "New Dec 27, 2026",
+            "Agent model",
+            "Open weights"
+          ],
+          "summary": "Two multimodal MoE agent models (125B with 6B active, 35B with 3B active; 256K context) trained on domestic accelerators for tool use, terminal coding, browser and computer use. Paper reports wins on 18 of 20 agentic benchmarks and 61.7% to 81.4% fewer tokens on VisBrowse. Weights are on Hugging Face. Vendor-reported results.",
+          "license": "Apache-2.0",
+          "stars": "91 stars (Dec 27, 2026)",
+          "links": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/inclusionAI/Agent-Venus"
+            },
+            {
+              "label": "Paper",
+              "url": "https://arxiv.org/abs/2612.39625"
+            }
+          ]
+        },
         {
           "name": "Ling-3.3-flash",
           "owner": "inclusionAI (Ant Group)",
@@ -1317,6 +1357,50 @@
       "id": "multi-agent",
       "name": "Multi-agent orchestration",
       "projects": [
+        {
+          "name": "nanoMuse",
+          "owner": "Zhejiang University APRIL Lab / nano-muse",
+          "tags": [
+            "New Dec 27, 2026",
+            "Always-on",
+            "Personal agent"
+          ],
+          "summary": "Open-source counterpart to Meta's Muse: one personal agent across Android, iOS, desktop and web, with a relay you can self-host. It keeps working when the app is closed, memory is plain files, and a Sentinel gate asks before anything irreversible. Desktop bundles DeepSeek Harness. v1.0.12 shipped Dec 23. Licence is GPL-3.0, so copyleft applies.",
+          "license": "GPL-3.0 (copyleft, flag)",
+          "stars": "5.0k stars (Dec 27, 2026)",
+          "links": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/nano-muse/nanoMuse"
+            },
+            {
+              "label": "Paper",
+              "url": "https://arxiv.org/abs/2610.08699"
+            }
+          ]
+        },
+        {
+          "name": "ARIS (Auto-Research-In-Sleep)",
+          "owner": "Shanghai Jiao Tong University",
+          "tags": [
+            "New Dec 27, 2026",
+            "Research harness",
+            "Skills"
+          ],
+          "summary": "Markdown-only skill pack (80+ SKILL.md files) that turns Claude Code, Codex or DeepSeek Harness into an overnight ML research loop. An executor model drives while a reviewer from a different model family critiques each artifact. Portable across harnesses, which makes it a useful reference design for cross-model review.",
+          "license": "MIT",
+          "stars": "21.4k stars (Dec 27, 2026)",
+          "links": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep"
+            },
+            {
+              "label": "Paper",
+              "url": "https://arxiv.org/abs/2605.03042"
+            }
+          ]
+        },
         {
           "name": "Agent Host Protocol (AHP)",
           "owner": "GitHub / Microsoft",
@@ -2629,6 +2713,28 @@
       "id": "tools",
       "name": "Tools and observability",
       "projects": [
+        {
+          "name": "SkillOpt",
+          "owner": "Microsoft Research",
+          "tags": [
+            "New Dec 27, 2026",
+            "Self-improving harness",
+            "Agent skills"
+          ],
+          "summary": "Trains a natural-language skill document as the learnable state of a frozen agent: an optimizer model turns scored rollouts into bounded add/delete/replace edits, accepted only if a held-out validation score improves. Reports +24.8 points inside Codex and +19.1 inside Claude Code on GPT-5.5; skills transfer across models and harnesses. SkillOpt-Sleep (v0.2.0) mines a coding agent's session transcripts overnight to stage skill updates.",
+          "license": "MIT",
+          "stars": "20.3k stars (Dec 27, 2026)",
+          "links": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/microsoft/SkillOpt"
+            },
+            {
+              "label": "Paper",
+              "url": "https://arxiv.org/abs/2605.23904"
+            }
+          ]
+        },
         {
           "name": "TokenEconomizer",
           "owner": "Microsoft Research + UC Berkeley (Jianfeng Gao, Ion Stoica)",
