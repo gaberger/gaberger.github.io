@@ -53,6 +53,28 @@
           ]
         },
         {
+          "name": "Infire",
+          "owner": "Cloudflare Research",
+          "tags": [
+            "New Dec 27, 2026",
+            "Rust",
+            "Prefill/decode split"
+          ],
+          "summary": "Cloudflare's Rust LLM inference engine from Workers AI, open-sourced as a reference implementation, not a maintained product. Router plus separate prefill and decode servers with KV cache moved GPU to GPU over RDMA (Mooncake Transfer Engine). On 8x H200 with Kimi K2.7 Code: ~44% faster prefill and ~14% faster decode than SGLang 0.5.18 (Cloudflare benchmark). Lacks newer architectures; Cloudflare won't use it for new models.",
+          "license": "Apache-2.0",
+          "stars": "213 (Dec 27, 2026)",
+          "links": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/cloudflareresearch/infire"
+            },
+            {
+              "label": "Blog",
+              "url": "https://blog.cloudflare.com/open-sourcing-infire/"
+            }
+          ]
+        },
+        {
           "name": "DwarfStar (ds4)",
           "owner": "antirez (Salvatore Sanfilippo)",
           "tags": [
@@ -1959,6 +1981,37 @@
       "id": "coding",
       "name": "Coding agents",
       "projects": [
+        {
+          "name": "Pax and Pydantic AI Harness 1.0",
+          "owner": "Pydantic",
+          "tags": [
+            "New Dec 27, 2026",
+            "Terminal agent",
+            "Plugins",
+            "Sandboxes"
+          ],
+          "summary": "Pax is an extensible terminal coding agent where every behavior (even the default Coder) is a plugin; agents can write and hot-load plugins mid-session. Pydantic AI Harness is the SDK under it with 100+ capabilities: sandboxes, context management, guardrails, durable execution. /workspace runs tool calls remotely across 10 sandbox providers (Modal, E2B, Daytona, Kubernetes). 1.0 shipped Dec 26. Generated plugins are executable Python, so review before loading.",
+          "license": "MIT",
+          "stars": "953 (harness repo, Dec 27, 2026)",
+          "links": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/pydantic/pydantic-ai-harness"
+            },
+            {
+              "label": "Pax docs",
+              "url": "https://pydantic.dev/docs/ai/pax/"
+            },
+            {
+              "label": "Harness docs",
+              "url": "https://pydantic.dev/docs/ai/harness/"
+            },
+            {
+              "label": "Announcement",
+              "url": "https://pydantic.dev/articles/pax-harness-1-0"
+            }
+          ]
+        },
         {
           "name": "Ling-Harness",
           "owner": "inclusionAI (Ant Group)",
