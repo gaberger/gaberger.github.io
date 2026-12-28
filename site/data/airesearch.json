@@ -5,6 +5,38 @@
       "name": "Local inference and edge serving",
       "projects": [
         {
+          "name": "BigRabbit",
+          "owner": "ProjectDMX (FROOT Lab, University of Maryland and UCLA)",
+          "tags": [
+            "New Dec 28, 2026",
+            "Local inference",
+            "MoE",
+            "Multi-agent serving",
+            "Approval UI"
+          ],
+          "summary": "Inference engine for running many agents in parallel on one consumer NVIDIA GPU (Ampere+, CUDA 13), built on FreeToken. Dynamic right-sized batching: on an RTX 5090 with Qwen4-35B-A3B it reports 2,048 tok/s concurrent output vs 836 for FreeToken and 872 for Strata, with 256K context vs FreeToken's 32K. Supports Qwen4-35B-A3B, Qwen3.8-Flash-Next and GLM-5.3-Flash (GGUF, NVFP4). Also white-box safety: SafeServe uses model-internal probes to flag risky tool calls and asks the user to approve before they run while other agents keep working (attack success 43.1% to 5.0%, under 1.8% decode overhead). Early repo (created Dec 20, 2026); CUDA only, so not a Tenstorrent or Halo path.",
+          "license": "Apache-2.0",
+          "stars": "38 stars, 3 forks (Dec 28, 2026)",
+          "links": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/ProjectDMX/BigRabbit"
+            },
+            {
+              "label": "Site",
+              "url": "https://projectdmx.github.io/"
+            },
+            {
+              "label": "Paper",
+              "url": "https://arxiv.org/abs/2612.22935"
+            },
+            {
+              "label": "SafeServe",
+              "url": "https://arxiv.org/abs/2612.25579"
+            }
+          ]
+        },
+        {
           "name": "Neutrino-2 (Fermion Research)",
           "owner": "Fermion Research",
           "tags": [
