@@ -1390,6 +1390,28 @@
       "name": "Multi-agent orchestration",
       "projects": [
         {
+          "name": "OpenAgentCore",
+          "owner": "MiniMax-AI",
+          "tags": [
+            "New Dec 29, 2026",
+            "Agent runtime",
+            "Always-on"
+          ],
+          "summary": "Self-hosted managed-agents runtime in Go. Stateless runners with all session state in one event log (a failed runner is resumed by another), a private sandbox per session, and sub-agents with their own leases that run across nodes. Pluggable models, harnesses, sandboxes and MCP servers; Feishu plugin and shared PowerContext memory. Fits the Router/Worker plus session-store pattern.",
+          "license": "MIT",
+          "stars": "419 (Dec 29, 2026)",
+          "links": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/MiniMax-AI/OpenAgentCore"
+            },
+            {
+              "label": "Site",
+              "url": "https://openagentcore.dev/"
+            }
+          ]
+        },
+        {
           "name": "nanoMuse",
           "owner": "Zhejiang University APRIL Lab / nano-muse",
           "tags": [
