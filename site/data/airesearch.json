@@ -5,6 +5,33 @@
       "name": "Local inference and edge serving",
       "projects": [
         {
+          "name": "Marlin (looped-LM KV memory)",
+          "owner": "SimeronAI",
+          "tags": [
+            "New Dec 30, 2026",
+            "Small models",
+            "Local inference",
+            "Looped LMs"
+          ],
+          "summary": "Parameter-free recurrent KV memory for looped language models. Marlin-4B (2.6 GB Q4, Qwen3.5-4B base, 256K ctx) claims 66.0% six-exam average at ~115 tok/s on M4 Max, matching Devstral Small 2 24B; Marlin-9B also released. Self-reported benchmarks; HN 549 pts.",
+          "license": "Apache-2.0",
+          "stars": "331 stars (Dec 30, 2026)",
+          "links": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/simeronAI/marlin"
+            },
+            {
+              "label": "Paper",
+              "url": "https://arxiv.org/abs/2612.39723"
+            },
+            {
+              "label": "Models",
+              "url": "https://huggingface.co/SimeronAI/Marlin-4B"
+            }
+          ]
+        },
+        {
           "name": "BigRabbit",
           "owner": "ProjectDMX (FROOT Lab, University of Maryland and UCLA)",
           "tags": [
@@ -2418,6 +2445,25 @@
       "name": "Verified languages for AI-written code",
       "tab": "Languages",
       "projects": [
+        {
+          "name": "Unute (verified Wasm compiler)",
+          "owner": "UCSD (Deian Stefan et al.)",
+          "tags": [
+            "New Dec 30, 2026",
+            "Rocq",
+            "Verified compiler",
+            "AI-written proofs"
+          ],
+          "summary": "First formally verified WebAssembly compiler, written in Rocq. Agents generated a ~50 KLOC proof in ~20 hours against a human-written ~2.4 KLOC spec (a fully agent-written spec came out subtly wrong). Matches wasm2c speed on SPEC 2006, 2x faster than vWasm. Paper only; no code repo found yet.",
+          "license": "Paper (CC BY 4.0)",
+          "stars": "arXiv 2612.42643 (Dec 26, 2026)",
+          "links": [
+            {
+              "label": "Paper",
+              "url": "https://arxiv.org/abs/2612.42643"
+            }
+          ]
+        },
         {
           "name": "veriDSH / vHarness",
           "owner": "SJTU IPADS + Huawei Fields Lab",
