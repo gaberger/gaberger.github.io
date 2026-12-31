@@ -460,7 +460,7 @@
           "tags": [
             "We own a QuietBox 2"
           ],
-          "summary": "The open software stack for our Tenstorrent QuietBox 2. tt-metal (TT-NN ops + TT-Metalium kernels) is the core, tt-forge is the MLIR compiler for PyTorch/JAX, tt-inference-server serves models with vLLM, and tt-studio is a web GUI to deploy and chat with models. Latest tt-studio: v2.13.2 (Dec 14, 2026); v2.13.0 (Nov 2026), adding fine-tune job deletion, a guided fine-tune tour, ~6x faster Hugging Face Xet downloads and shared RAG collections. Latest tt-metal: v0.81.1 (Oct 23, 2026). Latest tt-inference-server: v0.28.0 (Dec 18, 2026), adding Nanbeige4.3-33B (Apache-2.0, agentic coding, bilingual) on QuietBox 2 from the agentic-models image. Before it, v0.27.0 (Dec 11, 2026) was the first Agentic Models release: seven LLMs on QuietBox 2 (P300X2) from one image: Qwen3.6-27B, Qwen3.6-35B-A3B, Nemotron-3.5-Lightning-30B-A3B, K2-Horizon-MoVA-36B-A4B, Ornith-1.5-9B, Ornith-1.5-35B-A3B (experimental) and gemma-4-12B-it, validated on GPQA Diamond and Terminal-Bench 2.1. Earlier v0.26.0 (Oct 30, 2026) added K2-Horizon-7B, Muse-Glimmer-30B, Kolibri-1-BF16, gemma-4-26B-A4B-it and granite-4.2-30b.",
+          "summary": "The open software stack for our Tenstorrent QuietBox 2. tt-metal (TT-NN ops + TT-Metalium kernels) is the core, tt-forge is the MLIR compiler for PyTorch/JAX, tt-inference-server serves models with vLLM, and tt-studio is a web GUI to deploy and chat with models. Latest tt-studio: v2.13.2 (Dec 14, 2026); v2.13.0 (Nov 2026), adding fine-tune job deletion, a guided fine-tune tour, ~6x faster Hugging Face Xet downloads and shared RAG collections. Latest tt-metal: v0.81.1 (Oct 23, 2026). Latest tt-inference-server: v0.29.0 (Dec 29, 2026), adding Inkling-2-Mini (1M-token context) and NemoChonk-Nano-95B-A7B-Preview (~172 tok/s/user) on QuietBox 2, and gemma-4-12B-it on single P300 and P150 cards. Before it, v0.28.0 (Dec 18, 2026) added Nanbeige4.3-33B (Apache-2.0, agentic coding, bilingual) on QuietBox 2 from the agentic-models image. Before it, v0.27.0 (Dec 11, 2026) was the first Agentic Models release: seven LLMs on QuietBox 2 (P300X2) from one image: Qwen3.6-27B, Qwen3.6-35B-A3B, Nemotron-3.5-Lightning-30B-A3B, K2-Horizon-MoVA-36B-A4B, Ornith-1.5-9B, Ornith-1.5-35B-A3B (experimental) and gemma-4-12B-it, validated on GPQA Diamond and Terminal-Bench 2.1. Earlier v0.26.0 (Oct 30, 2026) added K2-Horizon-7B, Muse-Glimmer-30B, Kolibri-1-BF16, gemma-4-26B-A4B-it and granite-4.2-30b.",
           "license": "Apache-2.0",
           "stars": "1.7k tt-metal, Oct 31, 2026",
           "links": [
@@ -1416,6 +1416,28 @@
       "id": "multi-agent",
       "name": "Multi-agent orchestration",
       "projects": [
+        {
+          "name": "Qwen Code (Swarm orchestration)",
+          "owner": "QwenLM",
+          "tags": [
+            "New Dec 31, 2026",
+            "Multi-session",
+            "Coding agent"
+          ],
+          "summary": "Alibaba's open-source terminal, IDE and desktop coding agent. v0.35.0 (Dec 30, 2026) adds daemon-first multi-session Swarm orchestration with a live Web Shell Swarm panel (experimental, off by default), plus managed-agent sessions, queued messages and auditable skill install and rollback. Fits the parallel-session scheduler pattern.",
+          "license": "Apache-2.0",
+          "stars": "31.7k (Dec 31, 2026)",
+          "links": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/QwenLM/qwen-code"
+            },
+            {
+              "label": "Release",
+              "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.0"
+            }
+          ]
+        },
         {
           "name": "OpenAgentCore",
           "owner": "MiniMax-AI",
