@@ -1385,15 +1385,19 @@
           "name": "GLM",
           "owner": "Z.ai / Zhipu",
           "tags": [
-            "New Nov 24, 2026"
+            "New Jan 1, 2027"
           ],
-          "summary": "Top open-weight coding models. GLM-5.4 (Nov 23, 2026) is a 750B Loop Transformer (28 layers run twice, vision, 1M context); weights not yet released. GLM-5.3 is a 744B MoE with 40B active; GLM-5.3-Flash is 320B MoE, 18B active, MIT.",
-          "license": "GLM-5.3 License Caution Custom; Flash is MIT. Model-as-a-service providers over $10B revenue need Z.ai review",
-          "stars": "GLM-5.3 Weights Aug 28, 2026",
+          "summary": "GLM-5.4 weights released Dec 23, 2026: 754B Loop Transformer (28 layers run twice, 106 effective layers), vision encoder, 1M context; MXFP8 780 GB and BF16 1.5 TB, SGLang/vLLM recipes (smallest tested setup is four GB300s). License tightened release day: Z.ai security review for MaaS providers over $1B revenue (was $10B in the first commit). Far too large for a QuietBox 2 or a 192GB Halo box. GLM-5.3 is a 744B MoE with 40B active; GLM-5.3-Flash is 320B MoE, 18B active, MIT.",
+          "license": "GLM-5.4 License Caution Custom: MaaS providers over $1B revenue need Z.ai security review; Flash is MIT",
+          "stars": "GLM-5.4 weights Dec 23, 2026",
           "links": [
             {
               "label": "Hugging Face",
               "url": "https://huggingface.co/zai-org"
+            },
+            {
+              "label": "GLM-5.4",
+              "url": "https://huggingface.co/zai-org/GLM-5.4"
             },
             {
               "label": "GLM-5.3",
